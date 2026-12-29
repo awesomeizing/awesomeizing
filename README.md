@@ -7,15 +7,16 @@
 <br />
 
 <a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-bf3b26?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LINKEDIN-1b3d63?style=for-the-badge&logo=linkedin&logoColor=efe3c8" alt="LinkedIn" /></a>
-<a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/EMAIL-1c2230?style=for-the-badge&logo=gmail&logoColor=efe3c8" alt="Email" /></a>
+<a href="https://klay-beta.pages.dev"><img src="https://img.shields.io/badge/KLAY_BETA-1b3d63?style=for-the-badge" alt="KLAY Beta" /></a>
+<a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LINKEDIN-1c2230?style=for-the-badge&logo=linkedin&logoColor=efe3c8" alt="LinkedIn" /></a>
+<a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/EMAIL-bf3b26?style=for-the-badge&logo=gmail&logoColor=efe3c8" alt="Email" /></a>
 
 <img src="./assets/wave-divider.svg" alt="" width="100%" />
 
 <table>
   <tr>
     <td width="50%" align="center">
-      <a href="https://awesomeizing.github.io/sukesh-portfolio/work/klay/">
+      <a href="https://klay-beta.pages.dev">
         <img src="./assets/card-klay.svg" alt="01 KLAY — AI Desktop Video Studio" width="100%" />
       </a>
     </td>
@@ -50,6 +51,33 @@
     </td>
   </tr>
 </table>
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+</div>
+
+<details>
+  <summary><b>▾ Tap to inspect · Engineering &amp; AI proof</b></summary>
+  <br />
+  <table>
+    <tr><td><b>KLAY</b></td><td><a href="https://klay-beta.pages.dev">Live Beta ↗</a></td><td>Electron · React · TypeScript · FFmpeg · Puppeteer · Faster-Whisper · OAuth 2.0</td></tr>
+    <tr><td><b>SmartBin+</b></td><td><a href="https://smart-bins-alpha.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/SmartBin">Repo ↗</a></td><td>Team lead (4) · ESP32 · C++ · React · Firebase · Route optimizer · IEEE paper</td></tr>
+    <tr><td><b>VeilOps</b></td><td><a href="https://github.com/awesomeizing/Hackathon">Repo ↗</a></td><td>CICADA 2026 · Local redaction · SHA-256 · SQLite WAL outbox · Integration tests</td></tr>
+    <tr><td><b>Apparel ML</b></td><td><a href="https://github.com/awesomeizing/Apparel-Classification">Repo ↗</a></td><td>PyTorch · ViT-B/16 (83.6% → 86.5%) · Grad-CAM · 18 unit tests</td></tr>
+    <tr><td><b>More</b></td><td><a href="https://github.com/awesomeizing/EmoCraft">EmoCraft ↗</a> · <a href="https://detect-human-vs-machine.vercel.app">TextScan ↗</a> · <a href="https://github.com/awesomeizing/Youtube-Shorts">YT Shorts ↗</a></td><td>ONNX · Browser heuristics · Automated uploads</td></tr>
+  </table>
+</details>
+
+<details>
+  <summary><b>▾ Tap to inspect · Marketing &amp; SEO proof</b></summary>
+  <br />
+  <table>
+    <tr><td><b>AeroRun</b></td><td><a href="https://github.com/awesomeizing/AeroRun">Plan ↗</a> · <a href="https://github.com/awesomeizing/AeroRun-Meta-Ads">Ads ↗</a> · <a href="https://github.com/awesomeizing/AeroRun-Social">Social ↗</a></td><td>Simulated ₹1,00,000 launch · 32-page strategy · 50 creatives · CPA ₹1,695 vs ₹1,738</td></tr>
+    <tr><td><b>Comet SEO</b></td><td><a href="https://github.com/awesomeizing/Comet-SEO-Audit">Audit ↗</a></td><td>28 pages crawled · Python + Lighthouse · 58% missing alt text · 90-day roadmap</td></tr>
+  </table>
+</details>
+
+<div align="center">
 
 <img src="./assets/wave-divider.svg" alt="" width="100%" />
 

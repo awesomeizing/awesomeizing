@@ -71,9 +71,9 @@
       <path d="M-20 350 Q55 270 160 264 Q230 258 278 298 L310 370 L-20 370 Z" fill="#efe3c8" stroke-width="1.4"/>
       <path d="M-20 360 Q65 304 155 298 Q218 294 260 330 L272 370 L-20 370 Z" fill="#1b3d63" stroke-width="1.6"/>
       <path d="M25 88 Q70 28 155 14 Q245 0 330 22 Q415 44 468 94 L486 114 L462 106 L468 126 L446 108 L440 130 L424 108 L410 124 L398 100 Q362 78 315 74 Q255 68 205 92 Q140 62 80 88 Q45 98 25 88 Z" fill="#f6ecd4" stroke-width="2"/>
-      <circle cx="496" cy="118" r="4.5" fill="#f6ecd4" stroke-width="1.4"/>
-      <circle cx="478" cy="146" r="3" fill="#f6ecd4" stroke-width="1.2"/>
-      <circle cx="514" cy="140" r="2.8" fill="#f6ecd4" stroke-width="1.2"/>
+      <circle cx="484" cy="122" r="4" fill="#f6ecd4" stroke-width="1.4"/>
+      <circle cx="468" cy="148" r="3" fill="#f6ecd4" stroke-width="1.2"/>
+      <circle cx="482" cy="142" r="2.6" fill="#f6ecd4" stroke-width="1.2"/>
       <circle cx="448" cy="148" r="3.5" fill="#f6ecd4" stroke-width="1.2"/>
       <circle cx="418" cy="140" r="2.5" fill="#f6ecd4" stroke-width="1.1"/>
       <circle cx="386" cy="156" r="3" fill="#f6ecd4" stroke-width="1.1"/>
