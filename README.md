@@ -6,6 +6,7 @@
 
 <br />
 
+<a href="https://awesomeizing.github.io/"><img src="https://img.shields.io/badge/INTERACTIVE_HUB-d8a85c?style=for-the-badge" alt="Interactive Hub" /></a>
 <a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-bf3b26?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://klay-beta.pages.dev"><img src="https://img.shields.io/badge/KLAY_BETA-1b3d63?style=for-the-badge" alt="KLAY Beta" /></a>
 <a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LINKEDIN-1c2230?style=for-the-badge&logo=linkedin&logoColor=efe3c8" alt="LinkedIn" /></a>
