@@ -17,7 +17,9 @@
 
 ## What I build
 
-<img src="./assets/focus-banner.svg" alt="Systems and Apps, AI/ML and IoT, Growth and SEO" width="100%" />
+<a href="https://awesomeizing.github.io/sukesh-portfolio/">
+  <img src="./assets/focus-banner.svg" alt="Systems and Apps, AI/ML and IoT, Growth and SEO" width="100%" />
+</a>
 
 ## Currently building
 
@@ -94,12 +96,16 @@
   <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase,aws,pytorch,git,github,vercel&theme=dark" alt="PostgreSQL, SQLite, Firebase, Supabase, AWS, PyTorch, Git, GitHub, Vercel" />
 </p>
 
-<img src="./assets/toolkit.svg" alt="Toolkit and Certifications" width="100%" />
+<a href="https://github.com/awesomeizing?tab=repositories">
+  <img src="./assets/toolkit.svg" alt="Toolkit and Certifications" width="100%" />
+</a>
 
 ## Activity
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/bf3b26/awesomeizing" alt="Sukesh's GitHub contribution chart" width="100%" />
+  <a href="https://github.com/awesomeizing?tab=overview">
+    <img src="https://ghchart.rshah.org/bf3b26/awesomeizing" alt="Sukesh's GitHub contribution chart" width="100%" />
+  </a>
 </p>
 
 <br />
