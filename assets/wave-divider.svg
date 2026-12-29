@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 28" width="1200" height="28" aria-hidden="true">
-  <path d="M0 14 Q30 4 60 14 T120 14 T180 14 T240 14 T300 14 T360 14 T420 14 T480 14 T540 14" fill="none" stroke="#7ea8ce" stroke-width="2.2" stroke-linecap="round" opacity="0.95"/>
-  <circle cx="600" cy="14" r="6" fill="#bf3b26"/>
-  <circle cx="600" cy="14" r="9.5" fill="none" stroke="#efe3c8" stroke-width="1.2" opacity="0.6"/>
-  <path d="M660 14 Q690 4 720 14 T780 14 T840 14 T900 14 T960 14 T1020 14 T1080 14 T1140 14 T1200 14" fill="none" stroke="#7ea8ce" stroke-width="2.2" stroke-linecap="round" opacity="0.95"/>
-</svg>

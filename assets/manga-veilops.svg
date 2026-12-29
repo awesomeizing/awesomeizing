@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img" aria-label="Chapter 03 VeilOps — Zero-Trust Observability">
+  <defs>
+    <pattern id="ht3" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.3" fill="#fff" opacity="0.1"/></pattern>
+    <style>
+      .pkt { animation: go 2.4s linear infinite; }
+      @keyframes go { 0% { transform: translateX(0); opacity: 0; } 15% { opacity: 1; } 85% { opacity: 1; } 100% { transform: translateX(132px); opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="8" y="8" width="546" height="236" fill="#e4002b"/>
+  <rect x="2" y="2" width="546" height="236" fill="#111111" stroke="#111" stroke-width="5"/>
+  <rect x="2" y="2" width="546" height="236" fill="url(#ht3)"/>
+  <polygon points="2,2 146,2 118,238 2,238" fill="#e4002b"/>
+  <text x="64" y="38" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="16" letter-spacing="1.4">CH. 03</text>
+  <text x="64" y="138" text-anchor="middle" fill="#fff" font-family="'Yu Gothic', Georgia, serif" font-size="76" font-weight="900">秘</text>
+  <text x="64" y="172" text-anchor="middle" fill="#111" font-family="Impact, sans-serif" font-size="12" letter-spacing="0.8">SECRET</text>
+  <text x="64" y="210" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="11.5" letter-spacing="0.8">CICADA 2026</text>
+
+  <text x="156" y="54" fill="#fff" font-family="Impact, 'Arial Black', sans-serif" font-size="40">VEILOPS</text>
+  <text x="526" y="42" text-anchor="end" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="14" letter-spacing="0.8">LIVE + REPO ↗</text>
+  <text x="156" y="79" fill="#ffcb1f" font-family="'Comic Sans MS', system-ui, sans-serif" font-size="14" font-weight="700">raw logs → safe allow-listed metadata</text>
+
+  <g transform="translate(156, 98)">
+    <rect x="4" y="4" width="212" height="62" fill="#e4002b"/>
+    <rect x="0" y="0" width="212" height="62" fill="#fff" stroke="#111" stroke-width="3.5"/>
+    <text x="16" y="47" fill="#111" font-family="Impact, 'Arial Black', sans-serif" font-size="44">54</text>
+    <text x="74" y="28" fill="#e4002b" font-family="Impact, sans-serif" font-size="15">PRIVACY TESTS</text>
+    <text x="74" y="46" fill="#111" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">WAL outbox · SHA-256</text>
+  </g>
+
+  <!-- Animated sealed packet -->
+  <g transform="translate(382, 114)">
+    <line x1="0" y1="16" x2="146" y2="16" stroke="#ffcb1f" stroke-width="3" stroke-dasharray="7 5"/>
+    <g class="pkt">
+      <rect x="0" y="6" width="22" height="20" fill="#e4002b" stroke="#fff" stroke-width="2"/>
+    </g>
+  </g>
+
+  <g font-family="Impact, sans-serif" font-size="12" letter-spacing="0.5">
+    <rect x="156" y="190" width="76" height="26" fill="#ffcb1f"/><text x="194" y="207" text-anchor="middle" fill="#111">NODE.JS</text>
+    <rect x="240" y="190" width="66" height="26" fill="#fff"/><text x="273" y="207" text-anchor="middle" fill="#111">SQLITE</text>
+    <rect x="314" y="190" width="92" height="26" fill="#e4002b"/><text x="360" y="207" text-anchor="middle" fill="#fff">POSTGRES</text>
+    <rect x="414" y="190" width="92" height="26" fill="#fff"/><text x="460" y="207" text-anchor="middle" fill="#111">SUPABASE</text>
+  </g>
+</svg>

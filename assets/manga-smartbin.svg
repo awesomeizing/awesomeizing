@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img" aria-label="Chapter 02 SmartBin+ — IoT Waste Monitoring">
+  <defs>
+    <pattern id="ht2" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.3" fill="#111" opacity="0.1"/></pattern>
+    <style>
+      .ring { animation: ping 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      @keyframes ping { 0% { transform: scale(0.6); opacity: 1; } 100% { transform: scale(1.7); opacity: 0; } }
+    </style>
+  </defs>
+  <rect x="8" y="8" width="546" height="236" fill="#111"/>
+  <rect x="2" y="2" width="546" height="236" fill="#ffcb1f" stroke="#111" stroke-width="5"/>
+  <rect x="2" y="2" width="546" height="236" fill="url(#ht2)"/>
+  <polygon points="2,2 146,2 118,238 2,238" fill="#111"/>
+  <text x="64" y="38" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="16" letter-spacing="1.4">CH. 02</text>
+  <text x="64" y="138" text-anchor="middle" fill="#ffcb1f" font-family="'Yu Gothic', Georgia, serif" font-size="76" font-weight="900">巡</text>
+  <text x="64" y="172" text-anchor="middle" fill="#fff" font-family="Impact, sans-serif" font-size="11" letter-spacing="0.8">GO AROUND</text>
+  <text x="64" y="210" text-anchor="middle" fill="#e4002b" font-family="Impact, sans-serif" font-size="12" letter-spacing="0.8">TEAM OF 4</text>
+
+  <text x="156" y="54" fill="#111" font-family="Impact, 'Arial Black', sans-serif" font-size="40">SMARTBIN+</text>
+  <text x="526" y="42" text-anchor="end" fill="#e4002b" font-family="Impact, sans-serif" font-size="14" letter-spacing="0.8">LIVE + REPO ↗</text>
+  <text x="156" y="79" fill="#111" font-family="'Comic Sans MS', system-ui, sans-serif" font-size="14" font-weight="700">fill readings → a collection route</text>
+
+  <g transform="translate(156, 98)">
+    <rect x="4" y="4" width="212" height="62" fill="#111"/>
+    <rect x="0" y="0" width="212" height="62" fill="#fff" stroke="#111" stroke-width="3.5"/>
+    <text x="16" y="47" fill="#e4002b" font-family="Impact, 'Arial Black', sans-serif" font-size="46">4</text>
+    <text x="56" y="28" fill="#111" font-family="Impact, sans-serif" font-size="15">BINS MONITORED</text>
+    <text x="56" y="46" fill="#111" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">ESP32 · every 15s</text>
+  </g>
+
+  <g transform="translate(466, 128)">
+    <circle class="ring" cx="0" cy="0" r="24" fill="none" stroke="#e4002b" stroke-width="3.5"/>
+    <circle cx="0" cy="0" r="22" fill="#111" stroke="#fff" stroke-width="3"/>
+    <text x="0" y="5" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="14">15s</text>
+  </g>
+
+  <g font-family="Impact, sans-serif" font-size="12" letter-spacing="0.5">
+    <rect x="156" y="190" width="64" height="26" fill="#111"/><text x="188" y="207" text-anchor="middle" fill="#fff">ESP32</text>
+    <rect x="228" y="190" width="46" height="26" fill="#fff" stroke="#111" stroke-width="2.5"/><text x="251" y="207" text-anchor="middle" fill="#111">C++</text>
+    <rect x="282" y="190" width="64" height="26" fill="#111"/><text x="314" y="207" text-anchor="middle" fill="#fff">REACT</text>
+    <rect x="354" y="190" width="84" height="26" fill="#e4002b"/><text x="396" y="207" text-anchor="middle" fill="#fff">FIREBASE</text>
+    <rect x="446" y="190" width="76" height="26" fill="#fff" stroke="#111" stroke-width="2.5"/><text x="484" y="207" text-anchor="middle" fill="#111">IEEE</text>
+  </g>
+</svg>

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 250" width="560" height="250" role="img" aria-label="Chapter 06 Comet SEO Audit — 825 of 1,444 images missing alt text">
+  <defs>
+    <pattern id="ht6" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2.5" cy="2.5" r="1.3" fill="#111" opacity="0.1"/></pattern>
+    <style>
+      .scan { animation: sc 3s ease-in-out infinite; }
+      @keyframes sc { 0%,100% { transform: translateY(0); } 50% { transform: translateY(50px); } }
+    </style>
+  </defs>
+  <rect x="8" y="8" width="546" height="236" fill="#111"/>
+  <rect x="2" y="2" width="546" height="236" fill="#ffffff" stroke="#111" stroke-width="5"/>
+  <rect x="2" y="2" width="546" height="236" fill="url(#ht6)"/>
+  <polygon points="2,2 146,2 118,238 2,238" fill="#e4002b"/>
+  <text x="64" y="38" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="16" letter-spacing="1.4">CH. 06</text>
+  <text x="64" y="138" text-anchor="middle" fill="#fff" font-family="'Yu Gothic', Georgia, serif" font-size="76" font-weight="900">星</text>
+  <text x="64" y="172" text-anchor="middle" fill="#111" font-family="Impact, sans-serif" font-size="12" letter-spacing="0.8">STAR</text>
+  <text x="64" y="210" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="11" letter-spacing="0.8">SEO AUDIT</text>
+
+  <text x="156" y="54" fill="#111" font-family="Impact, 'Arial Black', sans-serif" font-size="38">COMET AUDIT</text>
+  <text x="526" y="42" text-anchor="end" fill="#e4002b" font-family="Impact, sans-serif" font-size="14" letter-spacing="0.8">AUDIT ↗</text>
+  <text x="156" y="79" fill="#111" font-family="'Comic Sans MS', system-ui, sans-serif" font-size="14" font-weight="700">28-page crawl → 90-day roadmap</text>
+
+  <g transform="translate(156, 98)">
+    <rect x="4" y="4" width="236" height="68" fill="#111"/>
+    <rect x="0" y="0" width="236" height="68" fill="#111" stroke="#111" stroke-width="3"/>
+    <text x="14" y="50" fill="#ffcb1f" font-family="Impact, 'Arial Black', sans-serif" font-size="44">825</text>
+    <text x="94" y="30" fill="#fff" font-family="Impact, sans-serif" font-size="14">NO ALT TEXT</text>
+    <text x="94" y="49" fill="#ffcb1f" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700">of 1,444 images (58%)</text>
+  </g>
+
+  <g transform="translate(422, 96)">
+    <rect x="0" y="0" width="96" height="72" fill="#ffcb1f" stroke="#111" stroke-width="3.5"/>
+    <rect x="12" y="14" width="72" height="7" fill="#111"/>
+    <rect x="12" y="28" width="56" height="6" fill="#111" opacity="0.6"/>
+    <rect x="12" y="41" width="66" height="6" fill="#e4002b"/>
+    <rect x="12" y="54" width="48" height="6" fill="#111" opacity="0.6"/>
+    <rect class="scan" x="4" y="10" width="88" height="4" fill="#e4002b"/>
+  </g>
+
+  <g font-family="Impact, sans-serif" font-size="12" letter-spacing="0.5">
+    <rect x="156" y="190" width="70" height="26" fill="#111"/><text x="191" y="207" text-anchor="middle" fill="#fff">PYTHON</text>
+    <rect x="234" y="190" width="94" height="26" fill="#e4002b"/><text x="281" y="207" text-anchor="middle" fill="#fff">LIGHTHOUSE</text>
+    <rect x="336" y="190" width="88" height="26" fill="#ffcb1f" stroke="#111" stroke-width="2.5"/><text x="380" y="207" text-anchor="middle" fill="#111">8-TAB XLS</text>
+    <rect x="432" y="190" width="86" height="26" fill="#111"/><text x="475" y="207" text-anchor="middle" fill="#fff">3 ARTICLES</text>
+  </g>
+</svg>

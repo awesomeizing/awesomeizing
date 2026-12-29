@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 245" width="1200" height="245" role="img" aria-label="Chapter 01 KLAY — Local-first AI Desktop Video Studio">
+  <defs>
+    <pattern id="ht1" width="10" height="10" patternUnits="userSpaceOnUse">
+      <circle cx="2.5" cy="2.5" r="1.4" fill="#111" opacity="0.1"/>
+    </pattern>
+    <style>
+      .head { animation: sweep 4.8s linear infinite; }
+      .pulse { animation: pulse 1.8s ease-in-out infinite; }
+      @keyframes sweep { 0% { transform: translateX(0); } 100% { transform: translateX(462px); } }
+      @keyframes pulse { 0%,100% { opacity: 0.7; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <!-- Hard comic shadow -->
+  <rect x="10" y="10" width="1184" height="229" fill="#111"/>
+  <rect x="2" y="2" width="1184" height="229" fill="#ffffff" stroke="#111" stroke-width="6"/>
+  <rect x="2" y="2" width="1184" height="229" fill="url(#ht1)"/>
+
+  <!-- Left red kanji panel -->
+  <polygon points="2,2 210,2 172,231 2,231" fill="#e4002b" stroke="#111" stroke-width="6"/>
+  <text x="86" y="42" text-anchor="middle" fill="#ffcb1f" font-family="Impact, 'Arial Black', sans-serif" font-size="18" letter-spacing="1.8">CH. 01</text>
+  <text x="86" y="146" text-anchor="middle" fill="#fff" stroke="#111" stroke-width="4" paint-order="stroke fill" font-family="'Yu Gothic', Georgia, serif" font-size="92" font-weight="900">映</text>
+  <text x="86" y="182" text-anchor="middle" fill="#111" font-family="Impact, 'Arial Black', sans-serif" font-size="13" letter-spacing="1">TO PROJECT</text>
+  <rect x="34" y="196" width="104" height="22" fill="#111"/>
+  <text x="86" y="211" text-anchor="middle" fill="#ffcb1f" font-family="Impact, sans-serif" font-size="11.5" letter-spacing="1">FLAGSHIP</text>
+
+  <!-- Middle headline & metric -->
+  <text x="234" y="68" fill="#111" font-family="Impact, 'Arial Black', sans-serif" font-size="58" letter-spacing="1">KLAY</text>
+  <text x="380" y="62" fill="#e4002b" font-family="'Comic Sans MS', system-ui, sans-serif" font-size="18" font-weight="700">hours of gameplay → vertical Shorts</text>
+  <text x="234" y="102" fill="#111" font-family="system-ui, sans-serif" font-size="14.5" font-weight="700">Local-first Electron/React studio · hardware-aware FFmpeg · Faster-Whisper · Puppeteer · OAuth 2.0</text>
+
+  <!-- Giant manga stat -->
+  <g transform="translate(234, 124)">
+    <rect x="4" y="4" width="290" height="72" fill="#111"/>
+    <rect x="0" y="0" width="290" height="72" fill="#ffcb1f" stroke="#111" stroke-width="4"/>
+    <text x="20" y="54" fill="#e4002b" stroke="#fff" stroke-width="6" paint-order="stroke fill" font-family="Impact, 'Arial Black', sans-serif" font-size="54">10</text>
+    <text x="92" y="34" fill="#111" font-family="Impact, sans-serif" font-size="17" letter-spacing="0.6">PIPELINE STAGES</text>
+    <text x="92" y="54" fill="#111" font-family="system-ui, sans-serif" font-size="12.5" font-weight="700">one human review gate</text>
+  </g>
+
+  <!-- Right animated timeline box -->
+  <g transform="translate(646, 114)">
+    <rect x="5" y="5" width="510" height="78" fill="#e4002b"/>
+    <rect x="0" y="0" width="510" height="78" fill="#111" stroke="#111" stroke-width="3"/>
+    <rect x="16" y="16" width="128" height="18" fill="#e4002b"/>
+    <rect x="154" y="16" width="174" height="18" fill="#ffcb1f"/>
+    <rect x="338" y="16" width="156" height="18" fill="#ffffff"/>
+    <rect x="16" y="44" width="224" height="18" fill="#ffffff"/>
+    <rect x="250" y="44" width="244" height="18" fill="#ffcb1f"/>
+    <g class="head">
+      <line x1="22" y1="6" x2="22" y2="72" stroke="#e4002b" stroke-width="4"/>
+      <circle cx="22" cy="6" r="5.5" fill="#ffcb1f" stroke="#111" stroke-width="2"/>
+    </g>
+  </g>
+
+  <!-- Top-right live button -->
+  <g transform="translate(946, 22)">
+    <rect x="4" y="4" width="212" height="40" fill="#111"/>
+    <rect class="pulse" x="0" y="0" width="212" height="40" fill="#e4002b" stroke="#111" stroke-width="3.5"/>
+    <text x="106" y="26" text-anchor="middle" fill="#fff" font-family="Impact, 'Arial Black', sans-serif" font-size="16" letter-spacing="1">OPEN KLAY BETA ↗</text>
+  </g>
+</svg>
