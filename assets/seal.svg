@@ -1,6 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 48" width="220" height="48" role="img" aria-label="Sukesh seal">
-  <rect x="10" y="6" width="36" height="36" rx="5" fill="#bf3b26"/>
-  <text x="28" y="31" text-anchor="middle" fill="#f6ecd4" font-family="Georgia, serif" font-size="22" font-weight="700">S</text>
-  <text x="58" y="23" fill="#1c2230" font-family="Georgia, serif" font-size="14" font-weight="700" letter-spacing="0.4">Every claim links to</text>
-  <text x="58" y="39" fill="#1b3d63" font-family="Georgia, serif" font-size="14" font-weight="700" letter-spacing="0.4">its evidence.</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 248 56" width="248" height="56" role="img" aria-label="Every claim links to its evidence">
+  <rect x="2" y="2" width="244" height="52" rx="10" fill="#efe3c8" stroke="#1c2230" stroke-width="1.6"/>
+  <rect x="12" y="10" width="36" height="36" rx="5" fill="#bf3b26"/>
+  <text x="30" y="35" text-anchor="middle" fill="#f6ecd4" font-family="Georgia, serif" font-size="22" font-weight="700">S</text>
+  <text x="60" y="25" fill="#1c2230" font-family="Georgia, serif" font-size="14" font-weight="700" letter-spacing="0.3">Every claim links to</text>
+  <text x="60" y="42" fill="#1b3d63" font-family="Georgia, serif" font-size="14" font-weight="700" letter-spacing="0.3">its evidence.</text>
 </svg>

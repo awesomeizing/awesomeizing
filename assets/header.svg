@@ -19,21 +19,21 @@
     <rect width="1200" height="340" fill="url(#sky)"/>
 
     <!-- Subtle horizontal clouds -->
-    <path d="M560 154 H960 a14 14 0 0 1 0 28 H610 a14 14 0 0 1 0 -28 z" fill="#f6ecd4" opacity="0.55"/>
-    <path d="M740 206 H1120 a12 12 0 0 1 0 24 H780 a12 12 0 0 1 0 -24 z" fill="#f6ecd4" opacity="0.45"/>
+    <path d="M580 116 H975 a13 13 0 0 1 0 26 H625 a13 13 0 0 1 0 -26 z" fill="#f6ecd4" opacity="0.5"/>
+    <path d="M720 176 H1060 a11 11 0 0 1 0 22 H755 a11 11 0 0 1 0 -22 z" fill="#f6ecd4" opacity="0.45"/>
 
-    <!-- Beni vermilion sun -->
-    <circle cx="595" cy="182" r="56" fill="#bf3b26"/>
+    <!-- Beni vermilion sun (positioned clear of headline text) -->
+    <circle cx="520" cy="212" r="46" fill="#bf3b26"/>
 
-    <!-- Distant Mt. Fuji -->
+    <!-- Distant Mt. Fuji (positioned clear of subtitle text) -->
     <g>
-      <path d="M620 264 Q710 218 742 184 L778 184 Q810 218 900 264 Z" fill="#1b3d63" stroke="#1c2230" stroke-width="2" stroke-linejoin="round"/>
-      <path d="M742 184 L778 184 Q792 200 806 212 L790 204 L778 216 L768 202 L755 216 L744 203 L730 212 Q736 198 742 184 Z" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.6" stroke-linejoin="round"/>
+      <path d="M555 268 Q620 232 644 208 L674 208 Q698 232 763 268 Z" fill="#1b3d63" stroke="#1c2230" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M644 208 L674 208 Q684 220 695 229 L682 223 L672 232 L663 221 L653 232 L644 222 L633 229 Q638 218 644 208 Z" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.5" stroke-linejoin="round"/>
     </g>
 
     <!-- Sea plane -->
-    <rect x="0" y="258" width="1200" height="82" fill="url(#sea)"/>
-    <path d="M510 282 Q550 274 590 282 T670 282 M740 302 Q790 294 840 302 T940 302 M460 318 Q510 310 560 318 T660 318" fill="none" stroke="#efe3c8" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
+    <rect x="0" y="264" width="1200" height="76" fill="url(#sea)"/>
+    <path d="M500 286 Q540 278 580 286 T660 286 M740 304 Q790 296 840 304 T940 304 M460 320 Q510 312 560 320 T660 320" fill="none" stroke="#efe3c8" stroke-width="2" opacity="0.5" stroke-linecap="round"/>
 
     <!-- Main woodblock Great Wave (left) -->
     <g stroke="#1c2230" stroke-linejoin="round" stroke-linecap="round">
@@ -87,13 +87,13 @@
       </text>
     </g>
 
-    <!-- Headline & Subtitle -->
+    <!-- Headline & Subtitle (strictly inside clear upper-right sky) -->
     <g text-anchor="end">
-      <text x="1038" y="96" fill="#1c2230" font-family="'Shippori Mincho B1', Georgia, 'Times New Roman', serif" font-size="60" font-weight="800" letter-spacing="-1">Sukesh</text>
-      <text x="1038" y="136" fill="#1c2230" font-family="'Shippori Mincho B1', Georgia, 'Times New Roman', serif" font-size="23" font-weight="500" opacity="0.92">Software, and the plan for how it reaches people.</text>
-      <line x1="680" y1="154" x2="1038" y2="154" stroke="#bf3b26" stroke-width="2"/>
-      <text x="1038" y="182" fill="#1c2230" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="14" font-weight="600" letter-spacing="0.6" opacity="0.82">BENGALURU · B.E. CSE (VTU, 2027)</text>
-      <text x="1038" y="204" fill="#1b3d63" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="600" letter-spacing="0.3">Desktop, backend &amp; full-stack systems · AI/ML · Marketing strategy</text>
+      <text x="1038" y="90" fill="#1c2230" font-family="'Shippori Mincho B1', Georgia, 'Times New Roman', serif" font-size="60" font-weight="800" letter-spacing="-1">Sukesh</text>
+      <text x="1038" y="126" fill="#1c2230" font-family="'Shippori Mincho B1', Georgia, 'Times New Roman', serif" font-size="21" font-weight="600" opacity="0.95">Software, and the plan for how it reaches people.</text>
+      <line x1="710" y1="142" x2="1038" y2="142" stroke="#bf3b26" stroke-width="2"/>
+      <text x="1038" y="166" fill="#1c2230" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" letter-spacing="0.6" opacity="0.88">BENGALURU · B.E. CSE (VTU, 2027)</text>
+      <text x="1038" y="188" fill="#1b3d63" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13" font-weight="600" letter-spacing="0.2">Desktop, backend &amp; full-stack · AI/ML · Marketing</text>
     </g>
 
     <!-- Frame border -->
