@@ -1,77 +1,118 @@
 <div align="center">
 
-<a href="https://awesomeizing.github.io/">
-  <img src="./assets/manga-cover.svg" alt="SUKESH — Volume One: Six chapters, six projects" width="100%" />
+<a href="https://awesomeizing.github.io/sukesh-portfolio/">
+  <img src="./assets/hero.svg" alt="Sukesh — Software, and the plan for how it reaches people" width="100%" />
 </a>
 
 <br />
 
-<a href="https://awesomeizing.github.io/"><img src="https://img.shields.io/badge/INTERACTIVE_HUB-ffcb1f?style=for-the-badge&logoColor=111111" alt="Interactive Hub" /></a>
-<a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-e4002b?style=for-the-badge" alt="Portfolio" /></a>
-<a href="https://klay-beta.pages.dev"><img src="https://img.shields.io/badge/KLAY_BETA-111111?style=for-the-badge" alt="KLAY Beta" /></a>
-<a href="https://hackathon-web-teal.vercel.app"><img src="https://img.shields.io/badge/VEILOPS_LIVE-6a4dff?style=for-the-badge" alt="VeilOps Live" /></a>
-<a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ffcb1f" alt="LinkedIn" /></a>
-<a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/EMAIL-e4002b?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" /></a>
+<a href="https://awesomeizing.github.io/"><img src="https://img.shields.io/badge/INTERACTIVE_HUB-d8a85c?style=for-the-badge" alt="Interactive Hub" /></a>
+<a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-bf3b26?style=for-the-badge" alt="Portfolio" /></a>
+<a href="https://klay-beta.pages.dev"><img src="https://img.shields.io/badge/KLAY_BETA-1b3d63?style=for-the-badge" alt="KLAY Beta" /></a>
+<a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LINKEDIN-1c2230?style=for-the-badge&logo=linkedin&logoColor=efe3c8" alt="LinkedIn" /></a>
+<a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/EMAIL-bf3b26?style=for-the-badge&logo=gmail&logoColor=efe3c8" alt="Email" /></a>
 
-<img src="./assets/manga-divider.svg" alt="" width="100%" />
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
 
 </div>
 
+## What I build
+
+<a href="https://awesomeizing.github.io/sukesh-portfolio/">
+  <img src="./assets/focus-banner.svg" alt="Systems and Apps, AI/ML and IoT, Growth and SEO" width="100%" />
+</a>
+
+## Currently building
+
 <a href="https://klay-beta.pages.dev">
-  <img src="./assets/manga-klay.svg" alt="CH. 01 KLAY — Local-first AI Desktop Video Studio" width="100%" />
+  <img src="./assets/klay-spotlight.svg" alt="KLAY — Local-first AI Desktop Video Studio" width="100%" />
 </a>
 
-<a href="https://smart-bins-alpha.vercel.app">
-  <img src="./assets/manga-smartbin.svg" alt="CH. 02 SmartBin+ — IoT Waste Monitoring" width="100%" />
-</a>
+## Selected prints
 
-<a href="https://hackathon-web-teal.vercel.app">
-  <img src="./assets/manga-veilops.svg" alt="CH. 03 VeilOps — Zero-Trust Observability" width="100%" />
-</a>
-
-<a href="https://github.com/awesomeizing/Apparel-Classification">
-  <img src="./assets/manga-apparel.svg" alt="CH. 04 Apparel Classification — 86.47% Accuracy" width="100%" />
-</a>
-
-<a href="https://github.com/awesomeizing/AeroRun">
-  <img src="./assets/manga-aerorun.svg" alt="CH. 05 AeroRun — Sneaker Launch Plan" width="100%" />
-</a>
-
-<a href="https://github.com/awesomeizing/Comet-SEO-Audit">
-  <img src="./assets/manga-comet.svg" alt="CH. 06 Comet SEO Audit — 825 Missing Alt Text" width="100%" />
-</a>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/awesomeizing/SmartBin">
+        <img src="./assets/card-smartbin.svg" alt="02 SmartBin+ — IoT Waste Monitoring" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/awesomeizing/Hackathon">
+        <img src="./assets/card-veilops.svg" alt="03 VeilOps — Zero-Trust Observability" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/awesomeizing/Apparel-Classification">
+        <img src="./assets/card-apparel.svg" alt="04 Apparel Classification — PyTorch Benchmark" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/awesomeizing/AeroRun">
+        <img src="./assets/card-aerorun.svg" alt="05 AeroRun — Sneaker Launch Strategy" width="100%" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/awesomeizing/Comet-SEO-Audit">
+        <img src="./assets/card-comet.svg" alt="06 Comet SEO Audit — Technical SEO" width="100%" />
+      </a>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/awesomeizing/EmoCraft">
+        <img src="./assets/card-lab.svg" alt="07 Lab & Automation — EmoCraft, TextScan, YT Shorts" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <details>
-  <summary><b>▾ Open Chapter Index &amp; Bonus Lab Builds</b></summary>
+  <summary><b>▾ Tap to inspect · Engineering &amp; AI proof</b></summary>
   <br />
   <table>
-    <tr><td><b>CH.01 · 映</b></td><td><b>KLAY</b></td><td><a href="https://klay-beta.pages.dev">Live Beta ↗</a> · <a href="https://awesomeizing.github.io/sukesh-portfolio/work/klay/">Case Study ↗</a></td><td>10 pipeline stages · Electron · React · FFmpeg · Whisper · OAuth 2.0</td></tr>
-    <tr><td><b>CH.02 · 巡</b></td><td><b>SmartBin+</b></td><td><a href="https://smart-bins-alpha.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/SmartBin">Repo ↗</a></td><td>Team lead (4) · ESP32 · C++ · React · Firebase · Route optimizer · IEEE paper</td></tr>
-    <tr><td><b>CH.03 · 秘</b></td><td><b>VeilOps</b></td><td><a href="https://hackathon-web-teal.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/Hackathon">Repo ↗</a></td><td>CICADA 2026 · 54 privacy tests · SQLite WAL outbox · SHA-256 · Supabase</td></tr>
-    <tr><td><b>CH.04 · 衣</b></td><td><b>Apparel ML</b></td><td><a href="https://github.com/awesomeizing/Apparel-Classification">Repo ↗</a></td><td>86.47% ViT-B/16 (451 held-out) · Grad-CAM · PyTorch · 18 unit tests</td></tr>
-    <tr><td><b>CH.05 · 走</b></td><td><b>AeroRun</b></td><td><a href="https://github.com/awesomeizing/AeroRun">Plan ↗</a> · <a href="https://github.com/awesomeizing/AeroRun-Meta-Ads">Ads ↗</a> · <a href="https://github.com/awesomeizing/AeroRun-Social">Social ↗</a></td><td>Simulated ₹1L launch · 50 creatives · CPA ₹1,695 vs ₹1,738</td></tr>
-    <tr><td><b>CH.06 · 星</b></td><td><b>Comet SEO</b></td><td><a href="https://github.com/awesomeizing/Comet-SEO-Audit">Audit ↗</a></td><td>Independent · 28 pages · 825/1,444 no alt · 90-day roadmap</td></tr>
-    <tr><td><b>EXTRA · 術</b></td><td><b>Lab Builds</b></td><td><a href="https://github.com/awesomeizing/EmoCraft">EmoCraft ↗</a> · <a href="https://detect-human-vs-machine.vercel.app">TextScan ↗</a> · <a href="https://github.com/awesomeizing/Youtube-Shorts">YT Shorts ↗</a></td><td>ONNX expression AI · Browser detector · Shorts scheduler</td></tr>
+    <tr><td><b>KLAY</b></td><td><a href="https://klay-beta.pages.dev">Live Beta ↗</a></td><td>Electron · React · TypeScript · FFmpeg · Puppeteer · Faster-Whisper · OAuth 2.0</td></tr>
+    <tr><td><b>SmartBin+</b></td><td><a href="https://smart-bins-alpha.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/SmartBin">Repo ↗</a></td><td>Team lead (4) · ESP32 · C++ · React · Firebase · Route optimizer · IEEE paper</td></tr>
+    <tr><td><b>VeilOps</b></td><td><a href="https://hackathon-web-teal.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/Hackathon">Repo ↗</a></td><td>CICADA 2026 · Local redaction · SHA-256 · SQLite WAL outbox · Integration tests</td></tr>
+    <tr><td><b>Apparel ML</b></td><td><a href="https://github.com/awesomeizing/Apparel-Classification">Repo ↗</a></td><td>PyTorch · ViT-B/16 (83.6% → 86.5%) · Grad-CAM · 18 unit tests</td></tr>
+    <tr><td><b>Lab &amp; Tools</b></td><td><a href="https://github.com/awesomeizing/EmoCraft">EmoCraft ↗</a> · <a href="https://detect-human-vs-machine.vercel.app">TextScan ↗</a> · <a href="https://github.com/awesomeizing/Youtube-Shorts">YT Shorts ↗</a></td><td>ONNX · Browser heuristics · Automated uploads</td></tr>
   </table>
 </details>
 
-<a href="https://awesomeizing.github.io/sukesh-portfolio/">
-  <img src="./assets/manga-fin.svg" alt="That's six! Who's next?" width="100%" />
-</a>
+<details>
+  <summary><b>▾ Tap to inspect · Marketing &amp; SEO proof</b></summary>
+  <br />
+  <table>
+    <tr><td><b>AeroRun</b></td><td><a href="https://github.com/awesomeizing/AeroRun">Plan ↗</a> · <a href="https://github.com/awesomeizing/AeroRun-Meta-Ads">Ads ↗</a> · <a href="https://github.com/awesomeizing/AeroRun-Social">Social ↗</a></td><td>Simulated ₹1,00,000 launch · 32-page strategy · 50 creatives · CPA ₹1,695 vs ₹1,738</td></tr>
+    <tr><td><b>Comet SEO</b></td><td><a href="https://github.com/awesomeizing/Comet-SEO-Audit">Audit ↗</a></td><td>28 pages crawled · Python + Lighthouse · 58% missing alt text · 90-day roadmap</td></tr>
+  </table>
+</details>
 
-<a href="https://awesomeizing.github.io/sukesh-portfolio/">
-  <img src="./assets/manga-end.svg" alt="About, Skills, and Open Portfolio" width="100%" />
-</a>
+## Skill tree
 
 <p align="center">
-  <a href="https://github.com/awesomeizing?tab=repositories">
-    <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nodejs,electron,vite,tailwind&theme=dark" alt="TypeScript, JavaScript, Python, C++, React, Node.js, Electron, Vite, Tailwind CSS" /><br />
-    <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase,aws,pytorch,git,github,vercel&theme=dark" alt="PostgreSQL, SQLite, Firebase, Supabase, AWS, PyTorch, Git, GitHub, Vercel" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,react,nodejs,electron,vite,tailwind&theme=dark" alt="TypeScript, JavaScript, Python, C++, React, Node.js, Electron, Vite, Tailwind CSS" /><br />
+  <img src="https://skillicons.dev/icons?i=postgres,sqlite,firebase,supabase,aws,pytorch,git,github,vercel&theme=dark" alt="PostgreSQL, SQLite, Firebase, Supabase, AWS, PyTorch, Git, GitHub, Vercel" />
 </p>
+
+<a href="https://github.com/awesomeizing?tab=repositories">
+  <img src="./assets/toolkit.svg" alt="Toolkit and Certifications" width="100%" />
+</a>
+
+## Activity
 
 <p align="center">
   <a href="https://github.com/awesomeizing?tab=overview">
-    <img src="https://ghchart.rshah.org/e4002b/awesomeizing" alt="Sukesh's GitHub contribution chart" width="100%" />
+    <img src="https://ghchart.rshah.org/bf3b26/awesomeizing" alt="Sukesh's GitHub contribution chart" width="100%" />
   </a>
 </p>
+
+<br />
+
+<div align="center">
+  <a href="https://awesomeizing.github.io/sukesh-portfolio/">
+    <img src="./assets/footer.svg" alt="Open the full interactive portfolio" width="100%" />
+  </a>
+</div>

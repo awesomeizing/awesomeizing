@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Sukesh — Software, and the plan for how it reaches people">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#c3d4d6"/>
+      <stop offset="58%" stop-color="#e3dcc5"/>
+      <stop offset="100%" stop-color="#efe3c8"/>
+    </linearGradient>
+    <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#86aab5"/>
+      <stop offset="100%" stop-color="#53798c"/>
+    </linearGradient>
+    <clipPath id="clip">
+      <rect width="1200" height="360" rx="16"/>
+    </clipPath>
+    <style>
+      .cloud-a { animation: driftA 11s ease-in-out infinite; }
+      .cloud-b { animation: driftB 15s ease-in-out infinite; }
+      .wave-main { animation: swell 4.2s ease-in-out infinite; transform-origin: 220px 360px; }
+      .wave-right { animation: swellR 4.8s ease-in-out infinite; transform-origin: 1120px 360px; }
+      .sun-halo { animation: halo 3.4s ease-in-out infinite; transform-origin: 530px 218px; }
+      .boat-bob { animation: bob 3.2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+      .sea-line { animation: seaFlow 5s linear infinite; }
+      .spray-1 { animation: sprayFloat 2.8s ease-in-out infinite; }
+      .spray-2 { animation: sprayFloat 3.4s ease-in-out 0.9s infinite; }
+      .spray-3 { animation: sprayFloat 3.1s ease-in-out 1.7s infinite; }
+      .hint { animation: blink 2.2s ease-in-out infinite; }
+      @keyframes driftA { 0%,100% { transform: translateX(0); } 50% { transform: translateX(36px); } }
+      @keyframes driftB { 0%,100% { transform: translateX(0); } 50% { transform: translateX(-30px); } }
+      @keyframes swell { 0%,100% { transform: translateY(0) scaleY(1); } 50% { transform: translateY(-9px) scaleY(1.032); } }
+      @keyframes swellR { 0%,100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-8px) rotate(-0.6deg); } }
+      @keyframes halo { 0%,100% { transform: scale(1); opacity: 0.14; } 50% { transform: scale(1.24); opacity: 0.28; } }
+      @keyframes bob { 0%,100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-7px) rotate(2.5deg); } }
+      @keyframes seaFlow { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -64; } }
+      @keyframes sprayFloat { 0%,100% { transform: translateY(0); opacity: 0.85; } 50% { transform: translateY(-8px); opacity: 1; } }
+      @keyframes blink { 0%,100% { opacity: 0.65; } 50% { opacity: 1; } }
+    </style>
+  </defs>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="360" fill="url(#sky)"/>
+
+    <!-- Drifting layered clouds -->
+    <g class="cloud-a">
+      <path d="M555 112 H960 a13 13 0 0 1 0 26 H600 a13 13 0 0 1 0 -26 z" fill="#f6ecd4" opacity="0.62"/>
+    </g>
+    <g class="cloud-b">
+      <path d="M720 174 H1050 a11 11 0 0 1 0 22 H755 a11 11 0 0 1 0 -22 z" fill="#f6ecd4" opacity="0.52"/>
+    </g>
+
+    <!-- Beni vermilion sun with breathing halo -->
+    <circle class="sun-halo" cx="530" cy="218" r="58" fill="#bf3b26" opacity="0.18"/>
+    <circle cx="530" cy="218" r="46" fill="#bf3b26"/>
+
+    <!-- Distant Mt. Fuji -->
+    <g>
+      <path d="M562 276 Q628 238 652 214 L682 214 Q706 238 772 276 Z" fill="#1b3d63" stroke="#1c2230" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M652 214 L682 214 Q692 226 703 235 L690 229 L680 238 L671 227 L661 238 L652 228 L641 235 Q646 224 652 214 Z" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+
+    <!-- Sea with animated flowing ripples -->
+    <rect x="0" y="270" width="1200" height="90" fill="url(#sea)"/>
+    <path class="sea-line" d="M440 292 Q480 284 520 292 T600 292 T680 292 T760 292 T840 292 T920 292 T1000 292" fill="none" stroke="#efe3c8" stroke-width="2" opacity="0.55" stroke-linecap="round" stroke-dasharray="26 14"/>
+    <path class="sea-line" d="M420 314 Q465 306 510 314 T600 314 T690 314 T780 314 T870 314 T960 314 T1050 314" fill="none" stroke="#efe3c8" stroke-width="1.8" opacity="0.45" stroke-linecap="round" stroke-dasharray="20 18"/>
+    <path class="sea-line" d="M440 336 Q485 328 530 336 T620 336 T710 336 T800 336 T890 336 T980 336" fill="none" stroke="#f6ecd4" stroke-width="1.5" opacity="0.35" stroke-linecap="round" stroke-dasharray="16 20"/>
+
+    <!-- Boat anchored on the sea via outer <g>, gently bobbing via inner <g> -->
+    <g transform="translate(822, 276)">
+      <g class="boat-bob">
+        <path d="M0 0 Q42 18 108 0 Q96 14 54 16 Q14 16 0 0 Z" fill="#d8a85c" stroke="#1c2230" stroke-width="1.6"/>
+        <circle cx="30" cy="-2" r="4" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.1"/>
+        <circle cx="46" cy="-2" r="4" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.1"/>
+        <circle cx="62" cy="-2" r="4" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.1"/>
+        <circle cx="78" cy="-2" r="4" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.1"/>
+      </g>
+    </g>
+
+    <!-- Great Wave (left) -->
+    <g class="wave-main" stroke="#1c2230" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-20 370 L-20 124 Q85 -10 272 16 Q412 20 480 110 Q442 84 394 100 Q366 64 320 70 Q274 76 254 116 Q238 166 270 212 Q322 262 442 274 L442 370 Z" fill="#1b3d63" stroke-width="2.6"/>
+      <path d="M-20 250 Q90 88 268 82 Q358 80 420 134 Q360 116 292 132 Q232 150 218 216 Q206 274 290 322 L290 370 L-20 370 Z" fill="#2e5f87" stroke-width="1.8"/>
+      <path d="M-20 292 Q75 150 225 134 Q300 126 350 160 Q285 152 232 178 Q180 206 180 274 Q182 320 235 370 L-20 370 Z" fill="#efe3c8" stroke-width="1.6"/>
+      <path d="M-20 330 Q60 224 190 216 Q265 212 320 256 L365 370 L-20 370 Z" fill="#142d4a" stroke-width="2"/>
+      <path d="M-20 350 Q55 270 160 264 Q230 258 278 298 L310 370 L-20 370 Z" fill="#efe3c8" stroke-width="1.4"/>
+      <path d="M-20 360 Q65 304 155 298 Q218 294 260 330 L272 370 L-20 370 Z" fill="#1b3d63" stroke-width="1.6"/>
+      <path d="M25 88 Q70 28 155 14 Q245 0 330 22 Q415 44 468 94 L486 114 L462 106 L468 126 L446 108 L440 130 L424 108 L410 124 L398 100 Q362 78 315 74 Q255 68 205 92 Q140 62 80 88 Q45 98 25 88 Z" fill="#f6ecd4" stroke-width="2"/>
+    </g>
+
+    <!-- Floating spray droplets (clear of headline text) -->
+    <g stroke="#1c2230" fill="#f6ecd4">
+      <circle class="spray-1" cx="468" cy="142" r="3.6" stroke-width="1.3"/>
+      <circle class="spray-2" cx="448" cy="152" r="3.2" stroke-width="1.2"/>
+      <circle class="spray-3" cx="418" cy="144" r="2.6" stroke-width="1.1"/>
+      <circle class="spray-1" cx="386" cy="160" r="3" stroke-width="1.1"/>
+      <circle class="spray-2" cx="458" cy="176" r="2.2" stroke-width="1"/>
+    </g>
+
+    <!-- Right corner wave -->
+    <g class="wave-right" stroke="#1c2230" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M1010 370 Q1035 288 1095 262 Q1148 242 1215 254 L1215 370 Z" fill="#1b3d63" stroke-width="2.2"/>
+      <path d="M1052 370 Q1074 302 1128 282 Q1168 268 1215 276 L1215 370 Z" fill="#efe3c8" stroke-width="1.4"/>
+      <path d="M1092 370 Q1112 318 1156 302 Q1185 292 1215 298 L1215 370 Z" fill="#142d4a" stroke-width="1.8"/>
+      <path d="M1002 294 Q1032 258 1084 248 L1068 264 L1088 260 L1076 274 L1098 268 Q1058 284 1030 302 Z" fill="#f6ecd4" stroke-width="1.6"/>
+    </g>
+
+    <!-- Vertical Japanese cartouche -->
+    <g transform="translate(1090, 38)">
+      <rect x="-4" y="-4" width="60" height="224" fill="none" stroke="#1c2230" stroke-width="1"/>
+      <rect x="0" y="0" width="52" height="216" fill="#f6ecd4" stroke="#1c2230" stroke-width="2"/>
+      <text x="26" y="34" text-anchor="middle" fill="#1c2230" font-family="'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif" font-size="22" font-weight="600">
+        <tspan x="26" dy="0">ス</tspan>
+        <tspan x="26" dy="25">ケ</tspan>
+        <tspan x="26" dy="25">ー</tspan>
+        <tspan x="26" dy="25">シ</tspan>
+        <tspan x="26" dy="25">ュ</tspan>
+        <tspan x="26" dy="29">六</tspan>
+        <tspan x="26" dy="25">景</tspan>
+      </text>
+    </g>
+
+    <!-- Clean Headline (strictly clear sky) -->
+    <g text-anchor="end">
+      <text x="1042" y="96" fill="#1c2230" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="800" letter-spacing="-1.5">Sukesh</text>
+      <text x="1042" y="132" fill="#1c2230" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="600">Software, and the plan for how it reaches people.</text>
+      <line x1="716" y1="148" x2="1042" y2="148" stroke="#bf3b26" stroke-width="2.5"/>
+      <text x="1042" y="176" fill="#1b3d63" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="13.5" font-weight="700" letter-spacing="1.2">BENGALURU · VTU CSE '27</text>
+      <text class="hint" x="1042" y="206" fill="#bf3b26" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.4">CLICK ANY PRINT TO OPEN ↗</text>
+    </g>
+
+    <rect x="1.5" y="1.5" width="1197" height="357" rx="16" fill="none" stroke="#1c2230" stroke-width="3"/>
+  </g>
+</svg>
