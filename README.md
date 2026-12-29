@@ -9,7 +9,7 @@
 <a href="https://awesomeizing.github.io/"><img src="https://img.shields.io/badge/INTERACTIVE_HUB-ffcb1f?style=for-the-badge&logoColor=111111" alt="Interactive Hub" /></a>
 <a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-e4002b?style=for-the-badge" alt="Portfolio" /></a>
 <a href="https://klay-beta.pages.dev"><img src="https://img.shields.io/badge/KLAY_BETA-111111?style=for-the-badge" alt="KLAY Beta" /></a>
-<a href="https://hackathon-web-teal.vercel.app"><img src="https://img.shields.io/badge/VEILOPS_LIVE-e4002b?style=for-the-badge" alt="VeilOps Live" /></a>
+<a href="https://hackathon-web-teal.vercel.app"><img src="https://img.shields.io/badge/VEILOPS_LIVE-6a4dff?style=for-the-badge" alt="VeilOps Live" /></a>
 <a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=ffcb1f" alt="LinkedIn" /></a>
 <a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/EMAIL-e4002b?style=for-the-badge&logo=gmail&logoColor=ffffff" alt="Email" /></a>
 
@@ -21,47 +21,28 @@
   <img src="./assets/manga-klay.svg" alt="CH. 01 KLAY — Local-first AI Desktop Video Studio" width="100%" />
 </a>
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://smart-bins-alpha.vercel.app">
-        <img src="./assets/manga-smartbin.svg" alt="CH. 02 SmartBin+ — IoT Waste Monitoring" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://hackathon-web-teal.vercel.app">
-        <img src="./assets/manga-veilops.svg" alt="CH. 03 VeilOps — Zero-Trust Observability" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/awesomeizing/Apparel-Classification">
-        <img src="./assets/manga-apparel.svg" alt="CH. 04 Apparel Classification — 86.47% Accuracy" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/awesomeizing/AeroRun">
-        <img src="./assets/manga-aerorun.svg" alt="CH. 05 AeroRun — Sneaker Launch Plan" width="100%" />
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/awesomeizing/Comet-SEO-Audit">
-        <img src="./assets/manga-comet.svg" alt="CH. 06 Comet SEO Audit — 825 Missing Alt Text" width="100%" />
-      </a>
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/awesomeizing/EmoCraft">
-        <img src="./assets/manga-lab.svg" alt="Extra Lab Builds — EmoCraft, TextScan, YT Shorts" width="100%" />
-      </a>
-    </td>
-  </tr>
-</table>
+<a href="https://smart-bins-alpha.vercel.app">
+  <img src="./assets/manga-smartbin.svg" alt="CH. 02 SmartBin+ — IoT Waste Monitoring" width="100%" />
+</a>
+
+<a href="https://hackathon-web-teal.vercel.app">
+  <img src="./assets/manga-veilops.svg" alt="CH. 03 VeilOps — Zero-Trust Observability" width="100%" />
+</a>
+
+<a href="https://github.com/awesomeizing/Apparel-Classification">
+  <img src="./assets/manga-apparel.svg" alt="CH. 04 Apparel Classification — 86.47% Accuracy" width="100%" />
+</a>
+
+<a href="https://github.com/awesomeizing/AeroRun">
+  <img src="./assets/manga-aerorun.svg" alt="CH. 05 AeroRun — Sneaker Launch Plan" width="100%" />
+</a>
+
+<a href="https://github.com/awesomeizing/Comet-SEO-Audit">
+  <img src="./assets/manga-comet.svg" alt="CH. 06 Comet SEO Audit — 825 Missing Alt Text" width="100%" />
+</a>
 
 <details>
-  <summary><b>▾ Open Chapter Index · Direct Repos &amp; Live Demos</b></summary>
+  <summary><b>▾ Open Chapter Index &amp; Bonus Lab Builds</b></summary>
   <br />
   <table>
     <tr><td><b>CH.01 · 映</b></td><td><b>KLAY</b></td><td><a href="https://klay-beta.pages.dev">Live Beta ↗</a> · <a href="https://awesomeizing.github.io/sukesh-portfolio/work/klay/">Case Study ↗</a></td><td>10 pipeline stages · Electron · React · FFmpeg · Whisper · OAuth 2.0</td></tr>
@@ -74,7 +55,13 @@
   </table>
 </details>
 
-<img src="./assets/manga-divider.svg" alt="" width="100%" />
+<a href="https://awesomeizing.github.io/sukesh-portfolio/">
+  <img src="./assets/manga-fin.svg" alt="That's six! Who's next?" width="100%" />
+</a>
+
+<a href="https://awesomeizing.github.io/sukesh-portfolio/">
+  <img src="./assets/manga-end.svg" alt="About, Skills, and Open Portfolio" width="100%" />
+</a>
 
 <p align="center">
   <a href="https://github.com/awesomeizing?tab=repositories">
@@ -88,7 +75,3 @@
     <img src="https://ghchart.rshah.org/e4002b/awesomeizing" alt="Sukesh's GitHub contribution chart" width="100%" />
   </a>
 </p>
-
-<a href="https://awesomeizing.github.io/sukesh-portfolio/">
-  <img src="./assets/manga-end.svg" alt="About, Skills, and Open Portfolio" width="100%" />
-</a>
