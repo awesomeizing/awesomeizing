@@ -1,7 +1,96 @@
+<div align="center">
+  <a href="https://awesomeizing.github.io/sukesh-portfolio/">
+    <img src="./assets/header.svg" alt="Sukesh — Software, and the plan for how it reaches people" width="100%" />
+  </a>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/awesomeizing) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/awesomeizing) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:awesomeizing@gmail.com) 
+  <p>
+    <a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/Portfolio-Six_Views-bf3b26?style=flat-square" alt="Portfolio" /></a>
+    <a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LinkedIn-Sukesh-1b3d63?style=flat-square&logo=linkedin&logoColor=efe3c8" alt="LinkedIn" /></a>
+    <a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/Email-awesomeizing%40gmail.com-1c2230?style=flat-square&logo=gmail&logoColor=efe3c8" alt="Email" /></a>
+  </p>
+</div>
 
-# 💻 Tech Stack:
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Unreal Engine](https://img.shields.io/badge/unrealengine-%23313131.svg?style=plastic&logo=unrealengine&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=plastic&logo=react&logoColor=%2361DAFB) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=plastic&logo=unity&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=plastic&logo=epicgames&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=plastic&logo=figma&logoColor=white) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=plastic&logo=powershell&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=plastic&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=plastic&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=plastic&logo=Cloudflare&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=plastic&logo=google-cloud&logoColor=white) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=plastic&logo=oracle&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=plastic&logo=next.js&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=plastic&logo=mysql&logoColor=white) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=plastic&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=plastic&logo=adobe%20photoshop&logoColor=white) ![Adobe Premiere Pro](https://img.shields.io/badge/Adobe%20Premiere%20Pro-9999FF.svg?style=plastic&logo=Adobe%20Premiere%20Pro&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=plastic&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=plastic&logo=Canva&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=plastic&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=plastic&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=plastic&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=plastic&logo=scikit-learn&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=plastic&logo=gitlab&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=plastic&logo=cisco&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=plastic&logo=nVIDIA&logoColor=white) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=plastic&logo=Ubisoft&logoColor=black) ![Riot Games](https://img.shields.io/badge/riotgames-D32936.svg?style=plastic&logo=riotgames&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=plastic&logo=xbox&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=plastic&logo=steam&logoColor=white)
+<p>
+  Computer Science undergraduate at <strong>Global Academy of Technology, Bengaluru (VTU, 2027)</strong>.
+  I build desktop, backend, and full-stack systems — and plan data-backed marketing for how they reach people.
+  Every claim here links to its evidence.
+</p>
 
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+## Selected Work — *Six Views*
+
+| # | Project | What it is | Stack / Focus | Evidence |
+|---:|---|---|---|---|
+| **01** | **KLAY** | Local-first AI desktop video studio turning long gameplay footage into vertical Shorts, with a hardware-aware FFmpeg planner, Faster-Whisper workers, Puppeteer caption rendering, and OAuth 2.0 publishing. | Electron · React · TypeScript · Node.js · Python · FFmpeg | Private repo · [Case study](https://awesomeizing.github.io/sukesh-portfolio/work/klay/) |
+| **02** | **SmartBin+** | IoT waste monitoring & route optimization platform. Team lead of 4 — ESP32 firmware, telemetry APIs, device auth, React dashboard, and IEEE-format paper. | ESP32 · C++ · React · TypeScript · Firebase · Vercel | [Repo](https://github.com/awesomeizing/SmartBin) · [Live](https://smart-bins-alpha.vercel.app) |
+| **03** | **VeilOps** | Zero-trust two-tier observability pipeline (CICADA 2026 Hackathon, team of 2) that redacts secrets locally and syncs sealed metadata via a SQLite WAL outbox. | Node.js · SQLite · PostgreSQL · React · Supabase | [Repo](https://github.com/awesomeizing/Hackathon) |
+| **04** | **Apparel Classification** | Benchmarked CNN and transformer models on 2,998 Indian, Western & Indo-Western garment images — 86.5% held-out accuracy with ViT-B/16, Grad-CAM & attention rollout. | PyTorch · ResNet-50 · ViT-B/16 · MobileNetV3 | [Repo](https://github.com/awesomeizing/Apparel-Classification) |
+| **05** | **AeroRun** | Concept ₹1,00,000 sneaker launch (all results simulated): 32-page strategy, 30-day social calendar, 50 creatives, and 3 Meta Ads CPA/break-even models in Excel. | Campaign Strategy · Meta Ads · Social · Excel | [Strategy](https://github.com/awesomeizing/AeroRun) · [Ads](https://github.com/awesomeizing/AeroRun-Meta-Ads) · [Social](https://github.com/awesomeizing/AeroRun-Social) |
+| **06** | **Comet SEO Audit** | Independent crawler-backed SEO audit of `wearcomet.com` (28 pages, Lighthouse on 3 templates), 90-day roadmap, 8-tab Excel workbook, and 3 buyer-intent articles. | Python · Lighthouse · Technical SEO · Excel | [Repo](https://github.com/awesomeizing/Comet-SEO-Audit) |
+
+> Also worth exploring: **[EmoCraft](https://github.com/awesomeizing/EmoCraft)** (local facial-expression recognition in Python/ONNX) · **[TextScan](https://github.com/awesomeizing/Detect-human-vs-machine)** ([live](https://detect-human-vs-machine.vercel.app)) · **[Youtube-Shorts](https://github.com/awesomeizing/Youtube-Shorts)** (scheduled upload automation)
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+## Evidenced Toolkit
+
+**Languages**  
+![TypeScript](https://img.shields.io/badge/TypeScript-1b3d63?style=flat-square&logo=typescript&logoColor=efe3c8)
+![JavaScript](https://img.shields.io/badge/JavaScript-1c2230?style=flat-square&logo=javascript&logoColor=efe3c8)
+![Python](https://img.shields.io/badge/Python-1b3d63?style=flat-square&logo=python&logoColor=efe3c8)
+![SQL](https://img.shields.io/badge/SQL-1c2230?style=flat-square&logo=postgresql&logoColor=efe3c8)
+![C++](https://img.shields.io/badge/C%2B%2B-1b3d63?style=flat-square&logo=cplusplus&logoColor=efe3c8)
+
+**Systems, Backend & Frontend**  
+![React](https://img.shields.io/badge/React-1c2230?style=flat-square&logo=react&logoColor=efe3c8)
+![Node.js](https://img.shields.io/badge/Node.js-1b3d63?style=flat-square&logo=nodedotjs&logoColor=efe3c8)
+![Electron](https://img.shields.io/badge/Electron-1c2230?style=flat-square&logo=electron&logoColor=efe3c8)
+![Vite](https://img.shields.io/badge/Vite-1b3d63?style=flat-square&logo=vite&logoColor=efe3c8)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-1c2230?style=flat-square&logo=tailwindcss&logoColor=efe3c8)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1b3d63?style=flat-square&logo=postgresql&logoColor=efe3c8)
+![SQLite](https://img.shields.io/badge/SQLite-1c2230?style=flat-square&logo=sqlite&logoColor=efe3c8)
+![Firebase](https://img.shields.io/badge/Firebase-1b3d63?style=flat-square&logo=firebase&logoColor=efe3c8)
+![Supabase](https://img.shields.io/badge/Supabase-1c2230?style=flat-square&logo=supabase&logoColor=efe3c8)
+![Vercel](https://img.shields.io/badge/Vercel-1b3d63?style=flat-square&logo=vercel&logoColor=efe3c8)
+
+**Cloud, ML & Media**  
+![AWS](https://img.shields.io/badge/AWS_EC2_%26_RDS-bf3b26?style=flat-square&logo=amazonaws&logoColor=efe3c8)
+![PyTorch](https://img.shields.io/badge/PyTorch-bf3b26?style=flat-square&logo=pytorch&logoColor=efe3c8)
+![ONNX](https://img.shields.io/badge/ONNX-1c2230?style=flat-square&logo=onnx&logoColor=efe3c8)
+![FFmpeg](https://img.shields.io/badge/FFmpeg-1b3d63?style=flat-square&logo=ffmpeg&logoColor=efe3c8)
+![Puppeteer](https://img.shields.io/badge/Puppeteer-1c2230?style=flat-square&logo=puppeteer&logoColor=efe3c8)
+![Vitest](https://img.shields.io/badge/Vitest-1b3d63?style=flat-square&logo=vitest&logoColor=efe3c8)
+![Git](https://img.shields.io/badge/Git-1c2230?style=flat-square&logo=git&logoColor=efe3c8)
+
+**Marketing & Strategy**  
+![Campaign Strategy](https://img.shields.io/badge/Campaign_Strategy-bf3b26?style=flat-square)
+![SEO Audits](https://img.shields.io/badge/SEO_Audits-1b3d63?style=flat-square)
+![Meta Ads](https://img.shields.io/badge/Meta_Ads-1c2230?style=flat-square&logo=meta&logoColor=efe3c8)
+![Lighthouse](https://img.shields.io/badge/Lighthouse-1b3d63?style=flat-square&logo=lighthouse&logoColor=efe3c8)
+![Canva](https://img.shields.io/badge/Canva-1c2230?style=flat-square&logo=canva&logoColor=efe3c8)
+![Excel Models](https://img.shields.io/badge/Excel_Models-1b3d63?style=flat-square)
+
+---
+
+## Certifications & Leadership
+
+- **Machine Learning Specialization** — DeepLearning.AI & Stanford (Coursera, Jan 2025)
+- **Cloud Computing with AWS** — IntrnForte (Feb 2026)
+- **Digital Marketing** — IntrnForte (Feb 2026)
+- **Team Lead (4 members)** — SmartBin+ major project; co-authored an IEEE-format paper
+- **Fashion Team Lead, College** — led the team to a 2nd-place finish
+
+<img src="./assets/wave-divider.svg" alt="" width="100%" />
+
+<div align="center">
+  <img src="./assets/seal.svg" alt="Every claim links to its evidence." width="200" />
+  <br />
+  <sub>
+    Seeking a <strong>software engineering</strong> or <strong>marketing internship</strong> · Bengaluru, India
+  </sub>
+  <br /><br />
+  <a href="https://awesomeizing.github.io/sukesh-portfolio/">
+    <img src="https://img.shields.io/badge/Unroll_the_full_portfolio-%E2%86%92-bf3b26?style=flat-square" alt="Visit Portfolio" />
+  </a>
+</div>
