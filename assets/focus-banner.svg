@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="What I build: Systems, AI/ML and IoT, Marketing and SEO">
+  <defs>
+    <style>
+      .pulseA { animation: pA 3s ease-in-out infinite; }
+      .pulseB { animation: pA 3s ease-in-out 1s infinite; }
+      .pulseC { animation: pA 3s ease-in-out 2s infinite; }
+      .waveLine { animation: slide 6s linear infinite; }
+      @keyframes pA { 0%,100% { opacity: 0.7; transform: scale(1); } 50% { opacity: 1; transform: scale(1.06); } }
+      @keyframes slide { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -40; } }
+    </style>
+  </defs>
+
+  <!-- Panel 1: Systems & Full-Stack -->
+  <g transform="translate(0, 0)">
+    <rect x="2" y="2" width="382" height="201" rx="14" fill="#efe3c8" stroke="#1c2230" stroke-width="2.5"/>
+    <rect x="2" y="2" width="382" height="38" rx="12" fill="#1b3d63"/>
+    <rect x="2" y="24" width="382" height="16" fill="#1b3d63"/>
+    <text x="20" y="27" fill="#f6ecd4" font-family="Georgia, serif" font-size="13" font-weight="700" letter-spacing="1.4">I · SYSTEMS &amp; APPS</text>
+
+    <text x="20" y="76" fill="#1c2230" font-family="Georgia, serif" font-size="26" font-weight="800">Ship end-to-end.</text>
+    <text x="20" y="102" fill="#1b3d63" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">Desktop, backend &amp; full-stack builds</text>
+    <text x="20" y="122" fill="#1c2230" font-family="system-ui, sans-serif" font-size="13" opacity="0.82">with retries, tests, and clean APIs.</text>
+
+    <!-- Animated pipeline glyph -->
+    <g transform="translate(20, 142)">
+      <rect x="0" y="0" width="66" height="36" rx="6" fill="#1c2230"/>
+      <text x="33" y="22" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="11" font-weight="700">UI</text>
+      <line class="waveLine" x1="68" y1="18" x2="128" y2="18" stroke="#bf3b26" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <rect x="130" y="0" width="76" height="36" rx="6" fill="#1b3d63"/>
+      <text x="168" y="22" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="11" font-weight="700">API</text>
+      <line class="waveLine" x1="208" y1="18" x2="266" y2="18" stroke="#bf3b26" stroke-width="2.5" stroke-dasharray="6 4"/>
+      <rect x="268" y="0" width="74" height="36" rx="6" fill="#bf3b26"/>
+      <text x="305" y="22" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="11" font-weight="700">DB</text>
+    </g>
+  </g>
+
+  <!-- Panel 2: AI/ML & IoT -->
+  <g transform="translate(409, 0)">
+    <rect x="2" y="2" width="382" height="201" rx="14" fill="#efe3c8" stroke="#1c2230" stroke-width="2.5"/>
+    <rect x="2" y="2" width="382" height="38" rx="12" fill="#1c2230"/>
+    <rect x="2" y="24" width="382" height="16" fill="#1c2230"/>
+    <text x="20" y="27" fill="#f6ecd4" font-family="Georgia, serif" font-size="13" font-weight="700" letter-spacing="1.4">II · AI / ML &amp; IOT</text>
+
+    <text x="20" y="76" fill="#1c2230" font-family="Georgia, serif" font-size="26" font-weight="800">Local &amp; grounded.</text>
+    <text x="20" y="102" fill="#1b3d63" font-family="system-ui, sans-serif" font-size="13.5" font-weight="600">PyTorch vision, Whisper &amp; ESP32</text>
+    <text x="20" y="122" fill="#1c2230" font-family="system-ui, sans-serif" font-size="13" opacity="0.82">benchmarked, explained &amp; deployed.</text>
+
+    <!-- Animated node ring -->
+    <g transform="translate(20, 140)">
+      <circle class="pulseA" cx="24" cy="20" r="14" fill="#1b3d63"/>
+      <text x="24" y="24" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="9.5" font-weight="800">ViT</text>
+      <circle class="pulseB" cx="72" cy="20" r="14" fill="#bf3b26"/>
+      <text x="72" y="24" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="9" font-weight="800">ONNX</text>
+      <circle class="pulseC" cx="120" cy="20" r="14" fill="#1c2230"/>
+      <text x="120" y="24" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="9" font-weight="800">ASR</text>
+      <rect x="158" y="4" width="184" height="32" rx="7" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.6"/>
+      <text x="250" y="24" text-anchor="middle" fill="#1c2230" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800">86.5% ViT-B/16 · 15s IoT</text>
+    </g>
+  </g>
+
+  <!-- Panel 3: Marketing & SEO -->
+  <g transform="translate(818, 0)">
+    <rect x="2" y="2" width="380" height="201" rx="14" fill="#efe3c8" stroke="#1c2230" stroke-width="2.5"/>
+    <rect x="2" y="2" width="380" height="38" rx="12" fill="#bf3b26"/>
+    <rect x="2" y="24" width="380" height="16" fill="#bf3b26"/>
+    <text x="20" y="27" fill="#f6ecd4" font-family="Georgia, serif" font-size="13" font-weight="700" letter-spacing="1.4">III · GROWTH &amp; SEO</text>
+
+    <text x="20" y="76" fill="#1c2230" font-family="Georgia, serif" font-size="26" font-weight="800">Data-backed reach.</text>
+    <text x="20" y="102" fill="#bf3b26" font-family="system-ui, sans-serif" font-size="13.5" font-weight="700">Campaigns, funnels &amp; Python SEO</text>
+    <text x="20" y="122" fill="#1c2230" font-family="system-ui, sans-serif" font-size="13" opacity="0.82">every creative decision has numbers.</text>
+
+    <!-- Mini bar badge -->
+    <g transform="translate(20, 140)">
+      <rect x="0" y="20" width="18" height="18" rx="3" fill="#1b3d63"/>
+      <rect x="24" y="12" width="18" height="26" rx="3" fill="#bf3b26"/>
+      <rect x="48" y="4" width="18" height="34" rx="3" fill="#1c2230"/>
+      <rect x="86" y="4" width="254" height="32" rx="7" fill="#f6ecd4" stroke="#1c2230" stroke-width="1.6"/>
+      <text x="213" y="24" text-anchor="middle" fill="#1c2230" font-family="system-ui, sans-serif" font-size="11.5" font-weight="800">₹1L Plan · 28-pg SEO Audit</text>
+    </g>
+  </g>
+</svg>
