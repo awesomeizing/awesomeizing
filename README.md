@@ -75,7 +75,7 @@
   <table>
     <tr><td><b>KLAY</b></td><td><a href="https://klay-beta.pages.dev">Live Beta ↗</a></td><td>Electron · React · TypeScript · FFmpeg · Puppeteer · Faster-Whisper · OAuth 2.0</td></tr>
     <tr><td><b>SmartBin+</b></td><td><a href="https://smart-bins-alpha.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/SmartBin">Repo ↗</a></td><td>Team lead (4) · ESP32 · C++ · React · Firebase · Route optimizer · IEEE paper</td></tr>
-    <tr><td><b>VeilOps</b></td><td><a href="https://github.com/awesomeizing/Hackathon">Repo ↗</a></td><td>CICADA 2026 · Local redaction · SHA-256 · SQLite WAL outbox · Integration tests</td></tr>
+    <tr><td><b>VeilOps</b></td><td><a href="https://hackathon-web-teal.vercel.app">Live ↗</a> · <a href="https://github.com/awesomeizing/Hackathon">Repo ↗</a></td><td>CICADA 2026 · Local redaction · SHA-256 · SQLite WAL outbox · Integration tests</td></tr>
     <tr><td><b>Apparel ML</b></td><td><a href="https://github.com/awesomeizing/Apparel-Classification">Repo ↗</a></td><td>PyTorch · ViT-B/16 (83.6% → 86.5%) · Grad-CAM · 18 unit tests</td></tr>
     <tr><td><b>Lab &amp; Tools</b></td><td><a href="https://github.com/awesomeizing/EmoCraft">EmoCraft ↗</a> · <a href="https://detect-human-vs-machine.vercel.app">TextScan ↗</a> · <a href="https://github.com/awesomeizing/Youtube-Shorts">YT Shorts ↗</a></td><td>ONNX · Browser heuristics · Automated uploads</td></tr>
   </table>

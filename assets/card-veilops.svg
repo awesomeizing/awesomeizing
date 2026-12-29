@@ -9,7 +9,7 @@
   <rect x="2" y="2" width="556" height="44" rx="12" fill="#1c2230"/>
   <rect x="2" y="28" width="556" height="18" fill="#1c2230"/>
   <text x="24" y="31" fill="#f6ecd4" font-family="Georgia, serif" font-size="14" font-weight="700" letter-spacing="1.4">03 · SYSTEMS · HACKATHON</text>
-  <text x="536" y="31" text-anchor="end" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" opacity="0.85">REPO ↗</text>
+  <text x="536" y="31" text-anchor="end" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="11.5" font-weight="700" opacity="0.9">LIVE + REPO ↗</text>
 
   <text x="24" y="92" fill="#1c2230" font-family="Georgia, serif" font-size="36" font-weight="800">VeilOps</text>
   <text x="24" y="118" fill="#1b3d63" font-family="system-ui, sans-serif" font-size="14" font-weight="600">Zero-Trust Observability Pipeline</text>
