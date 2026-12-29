@@ -46,9 +46,11 @@
   </g>
 
   <!-- Right CTA -->
-  <g class="btn" transform="translate(928, 152)">
-    <rect x="0" y="0" width="238" height="44" rx="8" fill="#bf3b26"/>
-    <text x="119" y="27" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.5">OPEN KLAY BETA ↗</text>
+  <g transform="translate(928, 152)">
+    <g class="btn">
+      <rect x="0" y="0" width="238" height="44" rx="8" fill="#bf3b26"/>
+      <text x="119" y="27" text-anchor="middle" fill="#f6ecd4" font-family="system-ui, sans-serif" font-size="13.5" font-weight="800" letter-spacing="0.5">OPEN KLAY BETA ↗</text>
+    </g>
   </g>
   <text x="912" y="179" text-anchor="end" fill="#efe3c8" font-family="monospace" font-size="12.5" opacity="0.75">klay-beta.pages.dev</text>
 </svg>
