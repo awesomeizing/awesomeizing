@@ -1,80 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="What I build: Systems, AI/ML and IoT, Growth and SEO">
-  <defs>
-    <style>
-      .pulseA { animation: pA 2.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-      .pulseB { animation: pA 2.6s ease-in-out 0.8s infinite; transform-box: fill-box; transform-origin: center; }
-      .pulseC { animation: pA 2.6s ease-in-out 1.6s infinite; transform-box: fill-box; transform-origin: center; }
-      .waveLine { animation: slide 2.2s linear infinite; }
-      .barA { animation: barAnim 2.8s ease-in-out infinite; transform-box: fill-box; transform-origin: bottom; }
-      .barB { animation: barAnim 2.8s ease-in-out 0.5s infinite; transform-box: fill-box; transform-origin: bottom; }
-      .barC { animation: barAnim 2.8s ease-in-out 1s infinite; transform-box: fill-box; transform-origin: bottom; }
-      @keyframes pA { 0%, 100% { opacity: 0.78; transform: scale(1); } 50% { opacity: 1; transform: scale(1.1); } }
-      @keyframes slide { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -20; } }
-      @keyframes barAnim { 0%, 100% { transform: scaleY(1); } 50% { transform: scaleY(0.58); } }
-    </style>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 175" width="1200" height="175" role="img" aria-label="Systems and Apps, AI/ML and IoT, Marketing and SEO">
+  <rect x="2" y="2" width="382" height="171" rx="8" fill="#f4eee1" stroke="#161513" stroke-width="2.5"/>
+  <text x="24" y="38" fill="#bf3b26" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">SYSTEMS &amp; APPS</text>
+  <text x="24" y="76" fill="#161513" font-family="Georgia, serif" font-size="26" font-weight="800">Ship end-to-end.</text>
+  <text x="24" y="108" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">Desktop apps, telemetry APIs and</text>
+  <text x="24" y="128" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">WAL outbox pipelines with real tests.</text>
+  <line x1="24" y1="148" x2="360" y2="148" stroke="#161513" stroke-width="2"/>
 
-  <!-- Panel 1: Systems & Full-Stack -->
-  <g transform="translate(0, 0)">
-    <rect x="2" y="2" width="382" height="201" rx="16" fill="#090d17" stroke="#f5c451" stroke-opacity="0.4" stroke-width="2"/>
-    <text x="22" y="34" fill="#f5c451" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">I · SYSTEMS &amp; APPS</text>
-    <text x="22" y="72" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="800">Ship end-to-end.</text>
-    <text x="22" y="98" fill="#a8b3cf" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">Desktop, backend &amp; full-stack builds</text>
-    <text x="22" y="118" fill="#64748b" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">with retries, WAL outbox &amp; clean APIs.</text>
+  <rect x="409" y="2" width="382" height="171" rx="8" fill="#f4eee1" stroke="#161513" stroke-width="2.5"/>
+  <text x="431" y="38" fill="#1b3d63" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">AI / ML &amp; IOT</text>
+  <text x="431" y="76" fill="#161513" font-family="Georgia, serif" font-size="26" font-weight="800">Local &amp; grounded.</text>
+  <text x="431" y="108" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">PyTorch benchmarks, Grad-CAM XAI,</text>
+  <text x="431" y="128" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">Whisper workers and ESP32 sensors.</text>
+  <line x1="431" y1="148" x2="767" y2="148" stroke="#161513" stroke-width="2"/>
 
-    <g transform="translate(22, 142)">
-      <rect x="0" y="0" width="72" height="36" rx="8" fill="#131a2c" stroke="#f5c451" stroke-opacity="0.5"/>
-      <text x="36" y="22" text-anchor="middle" fill="#ffe599" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">UI</text>
-      <line class="waveLine" x1="74" y1="18" x2="132" y2="18" stroke="#f5c451" stroke-width="2.6" stroke-dasharray="6 4"/>
-      <rect x="134" y="0" width="78" height="36" rx="8" fill="#131a2c" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="173" y="22" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">API</text>
-      <line class="waveLine" x1="214" y1="18" x2="270" y2="18" stroke="#38bdf8" stroke-width="2.6" stroke-dasharray="6 4"/>
-      <rect x="272" y="0" width="72" height="36" rx="8" fill="#f5c451"/>
-      <text x="308" y="22" text-anchor="middle" fill="#070911" font-family="ui-monospace, monospace" font-size="11.5" font-weight="800">DB</text>
-    </g>
-  </g>
-
-  <!-- Panel 2: AI/ML & IoT -->
-  <g transform="translate(409, 0)">
-    <rect x="2" y="2" width="382" height="201" rx="16" fill="#090d17" stroke="#38bdf8" stroke-opacity="0.4" stroke-width="2"/>
-    <text x="22" y="34" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">II · AI / ML &amp; IOT</text>
-    <text x="22" y="72" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="800">Local &amp; grounded.</text>
-    <text x="22" y="98" fill="#a8b3cf" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">PyTorch vision, Whisper &amp; ESP32</text>
-    <text x="22" y="118" fill="#64748b" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">benchmarked, explained &amp; deployed.</text>
-
-    <g transform="translate(22, 138)">
-      <g class="pulseA">
-        <circle cx="24" cy="22" r="17" fill="#131a2c" stroke="#38bdf8" stroke-width="1.6"/>
-        <text x="24" y="26" text-anchor="middle" fill="#7dd3fc" font-family="ui-monospace, monospace" font-size="10" font-weight="800">ViT</text>
-      </g>
-      <g class="pulseB">
-        <circle cx="74" cy="22" r="17" fill="#131a2c" stroke="#f5c451" stroke-width="1.6"/>
-        <text x="74" y="26" text-anchor="middle" fill="#ffe599" font-family="ui-monospace, monospace" font-size="9.5" font-weight="800">ONNX</text>
-      </g>
-      <g class="pulseC">
-        <circle cx="124" cy="22" r="17" fill="#131a2c" stroke="#34d399" stroke-width="1.6"/>
-        <text x="124" y="26" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="9" font-weight="800">ESP32</text>
-      </g>
-      <rect x="164" y="8" width="180" height="28" rx="8" fill="#0f1526" stroke="#38bdf8" stroke-opacity="0.35"/>
-      <text x="254" y="26" text-anchor="middle" fill="#f6f2e9" font-family="ui-monospace, monospace" font-size="11" font-weight="700">Grad-CAM · XAI Ready</text>
-    </g>
-  </g>
-
-  <!-- Panel 3: Growth & SEO -->
-  <g transform="translate(818, 0)">
-    <rect x="2" y="2" width="380" height="201" rx="16" fill="#090d17" stroke="#ff3b5c" stroke-opacity="0.45" stroke-width="2"/>
-    <text x="22" y="34" fill="#ff708b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1.4">III · GROWTH &amp; SEO</text>
-    <text x="22" y="72" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="800">Distribution engineered.</text>
-    <text x="22" y="98" fill="#a8b3cf" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">GTM models, Meta Ads &amp; tech SEO</text>
-    <text x="22" y="118" fill="#64748b" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">crawled, quantified &amp; cost-modeled.</text>
-
-    <g transform="translate(22, 136)">
-      <rect class="barA" x="0" y="14" width="14" height="28" rx="3" fill="#ff3b5c"/>
-      <rect class="barB" x="20" y="6" width="14" height="36" rx="3" fill="#f5c451"/>
-      <rect class="barC" x="40" y="10" width="14" height="32" rx="3" fill="#34d399"/>
-      <rect class="barA" x="60" y="2" width="14" height="40" rx="3" fill="#ffe599"/>
-      <rect x="92" y="6" width="248" height="32" rx="8" fill="#131a2c" stroke="#ff3b5c" stroke-opacity="0.4"/>
-      <text x="216" y="26" text-anchor="middle" fill="#f6f2e9" font-family="ui-monospace, monospace" font-size="11" font-weight="700">28 Pages · 50 Creatives · CPA</text>
-    </g>
-  </g>
+  <rect x="816" y="2" width="382" height="171" rx="8" fill="#f4eee1" stroke="#161513" stroke-width="2.5"/>
+  <text x="838" y="38" fill="#0f8a80" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">MARKETING &amp; SEO</text>
+  <text x="838" y="76" fill="#161513" font-family="Georgia, serif" font-size="26" font-weight="800">Measured launches.</text>
+  <text x="838" y="108" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">Go-to-market plans, Meta Ads models,</text>
+  <text x="838" y="128" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">and Python + Lighthouse site audits.</text>
+  <line x1="838" y1="148" x2="1174" y2="148" stroke="#161513" stroke-width="2"/>
 </svg>

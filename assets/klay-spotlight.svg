@@ -1,69 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 235" width="1200" height="235" role="img" aria-label="Currently Building: KLAY Desktop Video Studio">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210" width="1200" height="210" role="img" aria-label="KLAY — Local-first AI Desktop Video Studio">
   <defs>
-    <linearGradient id="kBorder" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#f5c451"/>
-      <stop offset="50%" stop-color="#ff3b5c"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
+    <clipPath id="kClip">
+      <rect x="2" y="2" width="1196" height="206" rx="12"/>
+    </clipPath>
     <style>
-      .head { animation: sweep 5.2s linear infinite; }
-      .dot { animation: blink 1.8s ease-in-out infinite; }
-      .b1 { animation: bar 1.1s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      .b2 { animation: bar 0.9s ease-in-out 0.25s infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      .b3 { animation: bar 1.3s ease-in-out 0.5s infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      .b4 { animation: bar 0.85s ease-in-out 0.7s infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      @keyframes sweep { 0% { transform: translateX(0); } 100% { transform: translateX(460px); } }
-      @keyframes blink { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
-      @keyframes bar { 0% { transform: scaleY(0.35); } 100% { transform: scaleY(1); } }
+      .perfs { animation: pmove 8s linear infinite; }
+      .head { animation: sweep 5.4s linear infinite; }
+      @keyframes pmove { 0% { transform: translateX(0); } 100% { transform: translateX(-48px); } }
+      @keyframes sweep { 0% { transform: translateX(0); } 100% { transform: translateX(350px); } }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="231" rx="20" fill="#080b14" stroke="url(#kBorder)" stroke-width="2.2"/>
-
-  <!-- Left Column -->
-  <circle class="dot" cx="36" cy="36" r="5.5" fill="#34d399"/>
-  <text x="52" y="40" fill="#ffe599" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">01 · FLAGSHIP IN ACTIVE BETA</text>
-
-  <text x="32" y="102" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="800" letter-spacing="-1.5">KLAY</text>
-  <rect x="176" y="68" width="196" height="28" rx="7" fill="#131a2c" stroke="#f5c451" stroke-opacity="0.45"/>
-  <text x="274" y="86" text-anchor="middle" fill="#ffe599" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">Local-First AI Video Studio</text>
-
-  <text x="32" y="136" fill="#a8b3cf" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5" font-weight="500">Turns hours of gameplay into 9:16 Shorts · NVENC/CPU planner, Faster-Whisper, Puppeteer &amp; OAuth 2.0.</text>
-
-  <g transform="translate(32, 162)" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">
-    <rect x="0" y="0" width="96" height="30" rx="8" fill="#ff3b5c"/><text x="48" y="19" text-anchor="middle" fill="#ffffff">ELECTRON</text>
-    <rect x="106" y="0" width="94" height="30" rx="8" fill="#131a2c" stroke="#f5c451" stroke-opacity="0.45"/><text x="153" y="19" text-anchor="middle" fill="#ffe599">REACT 19</text>
-    <rect x="210" y="0" width="90" height="30" rx="8" fill="#131a2c" stroke="#38bdf8" stroke-opacity="0.45"/><text x="255" y="19" text-anchor="middle" fill="#7dd3fc">FFMPEG</text>
-    <rect x="310" y="0" width="118" height="30" rx="8" fill="#131a2c" stroke="#34d399" stroke-opacity="0.45"/><text x="369" y="19" text-anchor="middle" fill="#6ee7b7">WHISPER</text>
-    <rect x="438" y="0" width="124" height="30" rx="8" fill="#f5c451"/><text x="499" y="19" text-anchor="middle" fill="#080b14">OPEN BETA ↗</text>
-  </g>
-
-  <!-- Right Column: Studio Pipeline Telemetry -->
-  <g transform="translate(656, 26)">
-    <rect width="510" height="183" rx="16" fill="#0e1424" stroke="#f5c451" stroke-opacity="0.32"/>
-    <text x="20" y="30" fill="#ffe599" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" letter-spacing="1">10-STAGE RENDER PIPELINE · 1 REVIEW GATE</text>
-
-    <!-- Waveform Bars -->
-    <g transform="translate(20, 48)">
-      <rect width="470" height="44" rx="8" fill="#070a12" stroke="#1e293b"/>
-      <rect class="b1" x="18" y="12" width="10" height="24" rx="3" fill="#f5c451"/>
-      <rect class="b2" x="38" y="8" width="10" height="28" rx="3" fill="#ffe599"/>
-      <rect class="b3" x="58" y="14" width="10" height="22" rx="3" fill="#38bdf8"/>
-      <rect class="b4" x="78" y="10" width="10" height="26" rx="3" fill="#f5c451"/>
-      <rect class="b1" x="98" y="15" width="10" height="21" rx="3" fill="#ff3b5c"/>
-      <rect class="b2" x="118" y="9" width="10" height="27" rx="3" fill="#ffe599"/>
-      <rect class="b3" x="138" y="13" width="10" height="23" rx="3" fill="#f5c451"/>
-      <rect class="b4" x="158" y="7" width="10" height="29" rx="3" fill="#34d399"/>
-      <text x="194" y="27" fill="#a8b3cf" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Peak @ 4:52 · Confidence HIGH · 73/100</text>
+  <g clip-path="url(#kClip)">
+    <rect x="2" y="2" width="1196" height="206" rx="12" fill="#5b2bd6"/>
+    <!-- Filmstrip perforations -->
+    <g class="perfs" fill="#fff6e0" opacity="0.32">
+      <rect x="16" y="10" width="20" height="9" rx="2"/><rect x="64" y="10" width="20" height="9" rx="2"/><rect x="112" y="10" width="20" height="9" rx="2"/>
+      <rect x="160" y="10" width="20" height="9" rx="2"/><rect x="208" y="10" width="20" height="9" rx="2"/><rect x="256" y="10" width="20" height="9" rx="2"/>
+      <rect x="304" y="10" width="20" height="9" rx="2"/><rect x="352" y="10" width="20" height="9" rx="2"/><rect x="400" y="10" width="20" height="9" rx="2"/>
+      <rect x="448" y="10" width="20" height="9" rx="2"/><rect x="496" y="10" width="20" height="9" rx="2"/><rect x="544" y="10" width="20" height="9" rx="2"/>
+      <rect x="592" y="10" width="20" height="9" rx="2"/><rect x="640" y="10" width="20" height="9" rx="2"/><rect x="688" y="10" width="20" height="9" rx="2"/>
+      <rect x="736" y="10" width="20" height="9" rx="2"/><rect x="784" y="10" width="20" height="9" rx="2"/><rect x="832" y="10" width="20" height="9" rx="2"/>
+      <rect x="880" y="10" width="20" height="9" rx="2"/><rect x="928" y="10" width="20" height="9" rx="2"/><rect x="976" y="10" width="20" height="9" rx="2"/>
+      <rect x="1024" y="10" width="20" height="9" rx="2"/><rect x="1072" y="10" width="20" height="9" rx="2"/><rect x="1120" y="10" width="20" height="9" rx="2"/>
+      <rect x="1168" y="10" width="20" height="9" rx="2"/>
     </g>
 
-    <!-- Timeline Track + Moving Playhead -->
-    <g transform="translate(20, 112)">
-      <rect width="470" height="10" rx="5" fill="#1e293b"/>
-      <rect width="340" height="10" rx="5" fill="#f5c451" opacity="0.85"/>
-      <rect class="head" x="0" y="-6" width="4" height="22" rx="2" fill="#38bdf8"/>
+    <!-- Left Text -->
+    <text x="36" y="54" fill="#ffb52e" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">CURRENTLY BUILDING · PRIVATE BETA</text>
+    <text x="36" y="106" fill="#fff6e0" font-family="'Segoe UI', system-ui, sans-serif" font-size="52" font-weight="800" letter-spacing="-2">KLAY</text>
+    <text x="178" y="98" fill="#fff6e0" font-family="Georgia, serif" font-size="22" font-weight="700">Local-first AI desktop video studio</text>
+    <text x="36" y="138" fill="#e9ddff" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">Turns hours of gameplay recordings into 9:16 Shorts. Everything runs on your own machine.</text>
+
+    <g transform="translate(36, 158)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">
+      <rect x="0" y="0" width="88" height="28" fill="#fff6e0"/><text x="44" y="18" text-anchor="middle" fill="#161513">Electron</text>
+      <rect x="96" y="0" width="84" height="28" fill="#ff5436"/><text x="138" y="18" text-anchor="middle" fill="#fff6e0">React 19</text>
+      <rect x="188" y="0" width="86" height="28" fill="#fff6e0"/><text x="231" y="18" text-anchor="middle" fill="#161513">FFmpeg</text>
+      <rect x="282" y="0" width="128" height="28" fill="#ffb52e"/><text x="346" y="18" text-anchor="middle" fill="#161513">Faster-Whisper</text>
+      <rect x="418" y="0" width="106" height="28" fill="#fff6e0"/><text x="471" y="18" text-anchor="middle" fill="#161513">Puppeteer</text>
     </g>
 
-    <text x="20" y="154" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5">Prepare → Analyze → Transcribe → Captions → <tspan fill="#6ee7b7" font-weight="700">Review Gate</tspan> → Upload</text>
+    <!-- Right: Reel Slate -->
+    <g transform="translate(770, 34)">
+      <rect width="396" height="146" fill="#fff6e0" stroke="#161513" stroke-width="2.5"/>
+      <circle cx="62" cy="73" r="36" fill="#ffb52e"/>
+      <path d="M53 56 L82 73 L53 90 Z" fill="#ff5436"/>
+      <text x="116" y="54" fill="#161513" font-family="'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="800">10 pipeline stages</text>
+      <text x="116" y="78" fill="#5b2bd6" font-family="'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="700">1 human review gate before render</text>
+      <rect x="116" y="96" width="254" height="10" fill="#e5d9bc"/>
+      <rect x="116" y="96" width="178" height="10" fill="#ff5436"/>
+      <rect class="head" x="116" y="91" width="4" height="20" fill="#161513"/>
+      <text x="116" y="128" fill="#161513" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700">Open live beta → klay-beta.pages.dev</text>
+    </g>
   </g>
+  <rect x="2" y="2" width="1196" height="206" rx="12" fill="none" stroke="#161513" stroke-width="2.5"/>
 </svg>

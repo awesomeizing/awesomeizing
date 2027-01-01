@@ -1,42 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 260" width="580" height="260" role="img" aria-label="02 SmartBin+ — IoT Waste Monitoring">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="SmartBin+ — IoT Waste Monitoring">
   <defs>
     <style>
-      .ping { animation: rp 2.4s ease-out infinite; transform-box: fill-box; transform-origin: center; }
-      .b1 { animation: bin 3s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      .b2 { animation: bin 3.4s ease-in-out 0.6s infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      @keyframes rp { 0% { transform: scale(0.7); opacity: 0.9; } 100% { transform: scale(1.65); opacity: 0; } }
-      @keyframes bin { 0% { transform: scaleY(0.88); } 100% { transform: scaleY(1.04); } }
+      .binA { animation: bA 3s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+      .binB { animation: bA 3.5s ease-in-out 0.6s infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+      @keyframes bA { 0% { transform: scaleY(0.92); } 100% { transform: scaleY(1.06); } }
     </style>
   </defs>
-  <rect x="2" y="2" width="576" height="256" rx="18" fill="#080b14" stroke="#34d399" stroke-opacity="0.45" stroke-width="2"/>
-  <text x="26" y="34" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700" letter-spacing="1.2">02 · IOT &amp; FLEET ROUTING</text>
-  <text x="554" y="34" text-anchor="end" fill="#f5c451" font-family="ui-monospace, monospace" font-size="11.5" font-weight="700">LIVE + REPO ↗</text>
+  <rect x="2" y="2" width="576" height="241" rx="10" fill="#f2c230" stroke="#161513" stroke-width="2.5"/>
+  <text x="26" y="36" fill="#17321f" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">IOT &amp; ROUTE OPTIMIZATION</text>
+  <text x="26" y="78" fill="#17321f" font-family="'Segoe UI', system-ui, sans-serif" font-size="36" font-weight="800" letter-spacing="-1.5">SmartBin+</text>
+  <text x="26" y="106" fill="#17321f" font-family="Georgia, serif" font-size="14.5">How full each bin is → a collection route</text>
+  <text x="26" y="130" fill="#17321f" opacity="0.82" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">4 ultrasonic bins on one ESP32. 2 s sense / 60 s upload.</text>
 
-  <text x="26" y="76" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800">SmartBin+</text>
-  <text x="26" y="102" fill="#a8b3cf" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">ESP32 ultrasonic sensing → Firebase → Haversine route optimizer.</text>
-
-  <!-- 4 Animated Bin Levels -->
-  <g transform="translate(26, 126)">
-    <rect width="260" height="72" rx="12" fill="#0e1424" stroke="#34d399" stroke-opacity="0.28"/>
-    <rect x="18" y="42" width="24" height="18" rx="3" fill="#34d399" class="b1"/>
-    <rect x="54" y="28" width="24" height="32" rx="3" fill="#f5c451" class="b2"/>
-    <rect x="90" y="14" width="24" height="46" rx="3" fill="#ff3b5c" class="b1"/>
-    <rect x="126" y="34" width="24" height="26" rx="3" fill="#38bdf8" class="b2"/>
-    <text x="168" y="34" fill="#ffe599" font-family="ui-monospace, monospace" font-size="12" font-weight="700">4 BINS</text>
-    <text x="168" y="52" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">2s / 60s SYNC</text>
+  <!-- 4 Bin Columns on Right -->
+  <g transform="translate(388, 30)">
+    <rect x="0" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
+    <rect class="binA" x="0" y="110" width="34" height="36" fill="#1f8a5b"/>
+    <rect x="44" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
+    <rect class="binB" x="44" y="62" width="34" height="84" fill="#17321f"/>
+    <rect x="88" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
+    <rect class="binA" x="88" y="22" width="34" height="124" fill="#e8472b"/>
+    <rect x="132" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
+    <rect class="binB" x="132" y="86" width="34" height="60" fill="#1f8a5b"/>
   </g>
 
-  <!-- Radar Node -->
-  <g transform="translate(470, 162)">
-    <circle class="ping" cx="0" cy="0" r="24" fill="none" stroke="#34d399" stroke-width="2"/>
-    <circle cx="0" cy="0" r="14" fill="#131a2c" stroke="#34d399" stroke-width="2"/>
-    <text x="0" y="4" text-anchor="middle" fill="#6ee7b7" font-family="ui-monospace, monospace" font-size="10" font-weight="800">IOT</text>
-  </g>
-
-  <g transform="translate(26, 214)" font-family="ui-monospace, monospace" font-size="11" font-weight="700">
-    <rect x="0" y="0" width="84" height="24" rx="6" fill="#131a2c" stroke="#34d399" stroke-opacity="0.4"/><text x="42" y="16" text-anchor="middle" fill="#6ee7b7">ESP32 C++</text>
-    <rect x="92" y="0" width="66" height="24" rx="6" fill="#131a2c" stroke="#38bdf8" stroke-opacity="0.4"/><text x="125" y="16" text-anchor="middle" fill="#7dd3fc">React</text>
-    <rect x="166" y="0" width="82" height="24" rx="6" fill="#131a2c" stroke="#f5c451" stroke-opacity="0.4"/><text x="207" y="16" text-anchor="middle" fill="#ffe599">Firebase</text>
-    <rect x="256" y="0" width="74" height="24" rx="6" fill="#34d399"/><text x="293" y="16" text-anchor="middle" fill="#070a12">Vercel</text>
+  <g transform="translate(26, 196)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">
+    <rect x="0" y="0" width="84" height="26" fill="#17321f"/><text x="42" y="17" text-anchor="middle" fill="#fff4cc">ESP32 C++</text>
+    <rect x="92" y="0" width="66" height="26" fill="#fff4cc" stroke="#17321f" stroke-width="1.5"/><text x="125" y="17" text-anchor="middle" fill="#17321f">React</text>
+    <rect x="166" y="0" width="80" height="26" fill="#fff4cc" stroke="#17321f" stroke-width="1.5"/><text x="206" y="17" text-anchor="middle" fill="#17321f">Firebase</text>
+    <rect x="254" y="0" width="76" height="26" fill="#e8472b"/><text x="292" y="17" text-anchor="middle" fill="#fff4cc">Live ↗</text>
   </g>
 </svg>

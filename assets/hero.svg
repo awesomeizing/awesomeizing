@@ -1,136 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 380" width="1200" height="380" role="img" aria-label="SUKESH — Software Engineering, AI Systems, and Growth Distribution">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-label="Sukesh — Main portfolio: Six Views">
   <defs>
-    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#05070c"/>
-      <stop offset="52%" stop-color="#0b101d"/>
-      <stop offset="100%" stop-color="#070911"/>
-    </linearGradient>
-    <radialGradient id="goldAura" cx="0.78" cy="0.32" r="0.55">
-      <stop offset="0%" stop-color="#f5c451" stop-opacity="0.22"/>
-      <stop offset="55%" stop-color="#d49b27" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#05070c" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="cyanAura" cx="0.18" cy="0.85" r="0.5">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.14"/>
-      <stop offset="100%" stop-color="#05070c" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="goldStroke" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#b88422"/>
-      <stop offset="50%" stop-color="#ffe599"/>
-      <stop offset="100%" stop-color="#d49b27"/>
-    </linearGradient>
-    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#f5c451" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#ffe599" stop-opacity="0.25"/>
-      <stop offset="100%" stop-color="#f5c451" stop-opacity="0"/>
-    </linearGradient>
-    <clipPath id="cardClip">
-      <rect x="2" y="2" width="1196" height="376" rx="22"/>
+    <clipPath id="hClip">
+      <rect x="2" y="2" width="1196" height="316" rx="14"/>
     </clipPath>
     <style>
-      .orb1 { animation: spinA 28s linear infinite; transform-origin: 940px 185px; }
-      .orb2 { animation: spinB 19s linear infinite; transform-origin: 940px 185px; }
-      .pulse { animation: blink 2s ease-in-out infinite; }
-      .sweep { animation: sweepX 5.8s ease-in-out infinite; }
-      .wave { animation: waveFlow 7s linear infinite; }
-      .floatA { animation: floatY 4.4s ease-in-out infinite; }
-      .floatB { animation: floatY 5.2s ease-in-out 1.2s infinite; }
-      @keyframes spinA { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      @keyframes spinB { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
-      @keyframes blink { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes sweepX { 0% { transform: translateX(-420px); } 100% { transform: translateX(1320px); } }
-      @keyframes waveFlow { 0% { stroke-dashoffset: 0; } 100% { stroke-dashoffset: -120; } }
-      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-6px); } }
+      .spin { animation: rot 16s linear infinite; transform-origin: 985px 160px; }
+      .reel { animation: slide 12s linear infinite; }
+      .stamp { animation: breathe 4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
+      @keyframes rot { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes slide { 0% { transform: translateX(0); } 100% { transform: translateX(-64px); } }
+      @keyframes breathe { 0% { transform: rotate(-4deg); } 100% { transform: rotate(2deg); } }
     </style>
   </defs>
 
-  <g clip-path="url(#cardClip)">
-    <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#bgGrad)"/>
-    <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#goldAura)"/>
-    <rect x="2" y="2" width="1196" height="376" rx="22" fill="url(#cyanAura)"/>
+  <g clip-path="url(#hClip)">
+    <rect x="2" y="2" width="1196" height="316" rx="14" fill="#161513"/>
 
-    <!-- Architectural Grid -->
-    <g stroke="#f5c451" stroke-opacity="0.055" stroke-width="1">
-      <line x1="0" y1="76" x2="1200" y2="76"/>
-      <line x1="0" y1="152" x2="1200" y2="152"/>
-      <line x1="0" y1="228" x2="1200" y2="228"/>
-      <line x1="0" y1="304" x2="1200" y2="304"/>
-      <line x1="200" y1="0" x2="200" y2="380"/>
-      <line x1="400" y1="0" x2="400" y2="380"/>
-      <line x1="600" y1="0" x2="600" y2="380"/>
-      <line x1="800" y1="0" x2="800" y2="380"/>
-      <line x1="1000" y1="0" x2="1000" y2="380"/>
+    <!-- Top filmstrip bar -->
+    <rect x="0" y="0" width="1200" height="24" fill="#22201d"/>
+    <g class="reel" fill="#f4eee1" opacity="0.22">
+      <rect x="16" y="7" width="22" height="10" rx="2"/><rect x="80" y="7" width="22" height="10" rx="2"/>
+      <rect x="144" y="7" width="22" height="10" rx="2"/><rect x="208" y="7" width="22" height="10" rx="2"/>
+      <rect x="272" y="7" width="22" height="10" rx="2"/><rect x="336" y="7" width="22" height="10" rx="2"/>
+      <rect x="400" y="7" width="22" height="10" rx="2"/><rect x="464" y="7" width="22" height="10" rx="2"/>
+      <rect x="528" y="7" width="22" height="10" rx="2"/><rect x="592" y="7" width="22" height="10" rx="2"/>
+      <rect x="656" y="7" width="22" height="10" rx="2"/><rect x="720" y="7" width="22" height="10" rx="2"/>
+      <rect x="784" y="7" width="22" height="10" rx="2"/><rect x="848" y="7" width="22" height="10" rx="2"/>
+      <rect x="912" y="7" width="22" height="10" rx="2"/><rect x="976" y="7" width="22" height="10" rx="2"/>
+      <rect x="1040" y="7" width="22" height="10" rx="2"/><rect x="1104" y="7" width="22" height="10" rx="2"/>
+      <rect x="1168" y="7" width="22" height="10" rx="2"/>
     </g>
 
-    <!-- Sweep Shimmer -->
-    <rect class="sweep" x="0" y="0" width="240" height="380" fill="url(#shine)" transform="skewX(-18)"/>
+    <!-- Left warm archival sheet -->
+    <rect x="28" y="42" width="760" height="248" fill="#f4eee1" stroke="#161513" stroke-width="2"/>
+    <rect x="34" y="48" width="748" height="236" fill="none" stroke="#161513" stroke-opacity="0.18" stroke-width="1"/>
 
-    <!-- Orbital Founder Core (Right) -->
-    <g opacity="0.92">
-      <circle cx="940" cy="185" r="138" fill="none" stroke="#f5c451" stroke-opacity="0.16" stroke-width="1.5"/>
-      <g class="orb1">
-        <circle cx="940" cy="185" r="118" fill="none" stroke="url(#goldStroke)" stroke-width="2" stroke-dasharray="140 50 32 45"/>
-        <circle cx="1058" cy="185" r="5" fill="#ffe599"/>
+    <!-- Red Hanko Stamp -->
+    <g class="stamp" transform="translate(696, 66)">
+      <rect width="58" height="58" rx="6" fill="#bf3b26"/>
+      <text x="29" y="42" text-anchor="middle" fill="#f4eee1" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="800">六</text>
+    </g>
+
+    <text x="58" y="128" fill="#161513" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="72" font-weight="800" letter-spacing="-3">Sukesh</text>
+    <text x="60" y="166" fill="#161513" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700">Software, and the case for it.</text>
+    <text x="60" y="198" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="500">Computer science student in Bengaluru. I build desktop, backend and ML systems,</text>
+    <text x="60" y="218" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="500">and I plan how they reach people.</text>
+
+    <rect x="60" y="240" width="236" height="32" fill="#1b3d63"/>
+    <text x="178" y="261" text-anchor="middle" fill="#f4eee1" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">Main portfolio: Six Views ↗</text>
+
+    <rect x="308" y="240" width="184" height="32" fill="none" stroke="#161513" stroke-width="2"/>
+    <text x="400" y="261" text-anchor="middle" fill="#161513" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700">7 portfolio worlds ↗</text>
+
+    <!-- Right: Spinning Vinyl Record -->
+    <g>
+      <circle cx="985" cy="160" r="120" fill="#0d0c0b" stroke="#2c2925" stroke-width="2"/>
+      <g class="spin">
+        <circle cx="985" cy="160" r="106" fill="none" stroke="#2c2925" stroke-width="1.2"/>
+        <circle cx="985" cy="160" r="92" fill="none" stroke="#2c2925" stroke-width="1.2"/>
+        <circle cx="985" cy="160" r="78" fill="none" stroke="#3d3933" stroke-width="1.4"/>
+        <circle cx="985" cy="160" r="64" fill="none" stroke="#2c2925" stroke-width="1.2"/>
+        <path d="M985 160 L905 70 A120 120 0 0 1 955 44 Z" fill="#f4eee1" opacity="0.1"/>
+        <path d="M985 160 L1065 250 A120 120 0 0 1 1015 276 Z" fill="#f4eee1" opacity="0.1"/>
+        <circle cx="985" cy="160" r="44" fill="#f2c230"/>
+        <text x="985" y="148" text-anchor="middle" fill="#161513" font-family="'Segoe UI', system-ui, sans-serif" font-size="11" font-weight="800">SIX VIEWS</text>
+        <text x="985" y="182" text-anchor="middle" fill="#161513" font-family="Georgia, serif" font-size="10" font-weight="700">BENGALURU</text>
       </g>
-      <g class="orb2">
-        <circle cx="940" cy="185" r="88" fill="none" stroke="#38bdf8" stroke-opacity="0.65" stroke-width="1.6" stroke-dasharray="70 34 18 28"/>
-        <circle cx="852" cy="185" r="4" fill="#38bdf8"/>
-      </g>
-      <circle cx="940" cy="185" r="56" fill="#0b101d" stroke="url(#goldStroke)" stroke-width="2.5"/>
-      <text x="940" y="205" text-anchor="middle" fill="#ffe599" font-family="Georgia, 'Times New Roman', serif" font-size="54" font-weight="800">S</text>
+      <circle cx="985" cy="160" r="7" fill="#161513"/>
     </g>
-
-    <!-- Floating Telemetry Chips on Right -->
-    <g class="floatA" transform="translate(748, 54)">
-      <rect width="154" height="34" rx="10" fill="#0f1526" stroke="#f5c451" stroke-opacity="0.45"/>
-      <circle class="pulse" cx="18" cy="17" r="4" fill="#34d399"/>
-      <text x="30" y="21" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">KLAY · IN BETA</text>
-    </g>
-    <g class="floatB" transform="translate(990, 286)">
-      <rect width="166" height="34" rx="10" fill="#0f1526" stroke="#38bdf8" stroke-opacity="0.5"/>
-      <text x="16" y="21" fill="#7dd3fc" font-family="'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700">7 WORLDS LIVE ↗</text>
-    </g>
-
-    <!-- Wave Horizon -->
-    <path class="wave" d="M0 326 Q150 306 300 326 T600 326 T900 326 T1200 326" fill="none" stroke="url(#goldStroke)" stroke-width="1.8" stroke-opacity="0.45" stroke-dasharray="14 8"/>
-
-    <!-- Top Status Pill -->
-    <g transform="translate(46, 36)">
-      <rect width="318" height="30" rx="15" fill="#121829" stroke="#f5c451" stroke-opacity="0.42"/>
-      <circle class="pulse" cx="18" cy="15" r="4.5" fill="#34d399"/>
-      <text x="32" y="19" fill="#ffe599" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" letter-spacing="1.2">SHIPPING IN PUBLIC · BENGALURU</text>
-    </g>
-
-    <!-- Hero Title & Subheadline -->
-    <text x="46" y="142" fill="#f6f2e9" font-family="'Segoe UI', system-ui, -apple-system, sans-serif" font-size="68" font-weight="800" letter-spacing="-2">SUKESH</text>
-    <rect x="330" y="102" width="136" height="30" rx="8" fill="#f5c451"/>
-    <text x="398" y="122" text-anchor="middle" fill="#070911" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="800" letter-spacing="1">FOUNDER MODE</text>
-
-    <text x="48" y="182" fill="#ffe599" font-family="'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700">Software Engineering × AI Systems × Growth Distribution</text>
-    <text x="48" y="212" fill="#a8b3cf" font-family="'Segoe UI', system-ui, sans-serif" font-size="15" font-weight="500">Building local-first desktop studios, zero-trust observability, PyTorch vision &amp; GTM engines.</text>
-
-    <!-- Verified Metrics Strip -->
-    <g transform="translate(46, 246)" font-family="'Segoe UI', system-ui, sans-serif">
-      <rect x="0" y="0" width="152" height="62" rx="12" fill="#0e1424" stroke="#f5c451" stroke-opacity="0.32"/>
-      <text x="16" y="28" fill="#ffe599" font-size="22" font-weight="800">06</text>
-      <text x="16" y="48" fill="#94a3b8" font-size="11" font-weight="700">FLAGSHIP BUILDS</text>
-
-      <rect x="166" y="0" width="164" height="62" rx="12" fill="#0e1424" stroke="#f5c451" stroke-opacity="0.32"/>
-      <text x="182" y="28" fill="#ffe599" font-size="22" font-weight="800">07</text>
-      <text x="182" y="48" fill="#94a3b8" font-size="11" font-weight="700">PLAYABLE WORLDS</text>
-
-      <rect x="344" y="0" width="166" height="62" rx="12" fill="#0e1424" stroke="#38bdf8" stroke-opacity="0.35"/>
-      <text x="360" y="28" fill="#7dd3fc" font-size="22" font-weight="800">54</text>
-      <text x="360" y="48" fill="#94a3b8" font-size="11" font-weight="700">ZERO-TRUST TESTS</text>
-
-      <rect x="524" y="0" width="174" height="62" rx="12" fill="#0e1424" stroke="#34d399" stroke-opacity="0.35"/>
-      <text x="540" y="28" fill="#6ee7b7" font-size="22" font-weight="800">86.47%</text>
-      <text x="540" y="48" fill="#94a3b8" font-size="11" font-weight="700">VIT-B/16 TEST ACC</text>
-    </g>
-
-    <!-- Bottom Callout -->
-    <text x="48" y="348" fill="#f5c451" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1">CLICK ANY CARD OR ENTER THE COMMAND HUB → AWESOMEIZING.GITHUB.IO</text>
   </g>
-
-  <rect x="2" y="2" width="1196" height="376" rx="22" fill="none" stroke="url(#goldStroke)" stroke-width="2"/>
+  <rect x="2" y="2" width="1196" height="316" rx="14" fill="none" stroke="#f4eee1" stroke-opacity="0.24" stroke-width="2"/>
 </svg>

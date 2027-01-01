@@ -1,62 +1,54 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="7 Interactive Portfolio Worlds">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 225" width="1200" height="225" role="img" aria-label="Main portfolio: Six Views (Japanese Woodblock) and six other interactive worlds">
   <defs>
-    <linearGradient id="gBorder" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#b88422"/>
-      <stop offset="50%" stop-color="#ffe599"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
+    <clipPath id="wbClip">
+      <rect x="20" y="20" width="380" height="185" rx="6"/>
+    </clipPath>
     <style>
-      .dot { animation: p 2.2s ease-in-out infinite; }
-      .scan { animation: sc 4.8s linear infinite; }
-      @keyframes p { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes sc { 0% { transform: translateX(0); } 100% { transform: translateX(1120px); } }
+      .cloud { animation: drift 9s ease-in-out infinite alternate; }
+      .wave { animation: swell 4.5s ease-in-out infinite alternate; transform-origin: 120px 205px; }
+      @keyframes drift { 0% { transform: translateX(-10px); } 100% { transform: translateX(18px); } }
+      @keyframes swell { 0% { transform: translateY(0); } 100% { transform: translateY(-5px); } }
     </style>
   </defs>
 
-  <rect x="2" y="2" width="1196" height="201" rx="18" fill="#070a12" stroke="url(#gBorder)" stroke-width="2"/>
-  <rect class="scan" x="20" y="6" width="80" height="2" fill="#ffe599" opacity="0.7"/>
+  <rect x="2" y="2" width="1196" height="221" rx="12" fill="#f4eee1" stroke="#161513" stroke-width="2.5"/>
 
-  <circle class="dot" cx="34" cy="34" r="5" fill="#f5c451"/>
-  <text x="50" y="39" fill="#ffe599" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">MULTI-VERSE PORTFOLIO · 7 PLAYABLE EXPERIENCES</text>
-  <text x="1166" y="39" text-anchor="end" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">OPEN ARCADE ↗</text>
+  <!-- Left: Animated Miniature Woodblock Print -->
+  <g clip-path="url(#wbClip)">
+    <rect x="20" y="20" width="380" height="185" fill="#efe3c8"/>
+    <circle cx="242" cy="112" r="28" fill="#bf3b26"/>
+    <!-- Mt Fuji -->
+    <path d="M210 156 L278 96 L300 96 L368 156 Z" fill="#1b3d63"/>
+    <path d="M278 96 L300 96 L312 110 L296 105 L289 112 L281 104 L268 110 Z" fill="#f8f1e0"/>
+    <!-- Cloud -->
+    <path class="cloud" d="M160 52 Q188 38 220 48 Q242 44 252 56 Q210 62 160 52 Z" fill="#f8f1e0" opacity="0.88"/>
+    <!-- Great Wave -->
+    <g class="wave">
+      <path d="M16 210 L16 96 Q74 36 146 60 Q186 74 196 102 Q166 90 144 108 Q126 128 156 156 L246 168 L246 210 Z" fill="#1b3d63"/>
+      <path d="M144 58 Q166 54 182 70 L170 74 Q158 64 146 68 Z" fill="#f8f1e0"/>
+    </g>
+    <rect x="20" y="154" width="380" height="52" fill="#2e5f87" opacity="0.55"/>
+    <!-- Hanko cartouche -->
+    <rect x="356" y="32" width="30" height="72" fill="#f8f1e0" stroke="#1c2230" stroke-width="1.5"/>
+    <text x="371" y="54" text-anchor="middle" fill="#1c2230" font-family="Georgia, serif" font-size="14" font-weight="700">六</text>
+    <text x="371" y="74" text-anchor="middle" fill="#1c2230" font-family="Georgia, serif" font-size="14" font-weight="700">景</text>
+    <text x="371" y="94" text-anchor="middle" fill="#bf3b26" font-family="Georgia, serif" font-size="14" font-weight="800">印</text>
+  </g>
+  <rect x="20" y="20" width="380" height="185" rx="6" fill="none" stroke="#161513" stroke-width="2.5"/>
 
-  <text x="28" y="76" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="800">Same 6 flagship builds. 7 completely different interactive worlds.</text>
+  <!-- Right: Main Portfolio + 6 Alternative Worlds -->
+  <text x="430" y="46" fill="#bf3b26" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">MAIN PORTFOLIO</text>
+  <text x="430" y="84" fill="#161513" font-family="Georgia, 'Times New Roman', serif" font-size="32" font-weight="800">Six Views · Japanese Woodblock</text>
+  <text x="430" y="112" fill="#4b4740" font-family="'Segoe UI', system-ui, sans-serif" font-size="14.5">Horizontal scroll past Mount Fuji with 14-pass inking, day/night switch, and shoji case studies.</text>
 
-  <!-- 7 World Tiles -->
-  <g transform="translate(28, 100)" font-family="'Segoe UI', system-ui, sans-serif">
-    <rect x="0" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#f5c451" stroke-opacity="0.5"/>
-    <text x="14" y="26" fill="#f5c451" font-size="11" font-weight="800">01 · ASTRO</text>
-    <text x="14" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Woodblock</text>
-    <text x="14" y="66" fill="#94a3b8" font-size="11">14-pass Edo scroll</text>
-
-    <rect x="165" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#38bdf8" stroke-opacity="0.5"/>
-    <text x="179" y="26" fill="#7dd3fc" font-size="11" font-weight="800">02 · 3D FLIGHT</text>
-    <text x="179" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Island World</text>
-    <text x="179" y="66" fill="#94a3b8" font-size="11">Fly &amp; land on cases</text>
-
-    <rect x="330" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#ff4769" stroke-opacity="0.55"/>
-    <text x="344" y="26" fill="#ff708b" font-size="11" font-weight="800">03 · ANIME FX</text>
-    <text x="344" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Sukesh Arc</text>
-    <text x="344" y="66" fill="#94a3b8" font-size="11">Eye-flare cut-ins</text>
-
-    <rect x="495" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#f5c451" stroke-opacity="0.45"/>
-    <text x="509" y="26" fill="#ffe599" font-size="11" font-weight="800">04 · COMIC</text>
-    <text x="509" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Manga Vol. 1</text>
-    <text x="509" y="66" fill="#94a3b8" font-size="11">Slanted ink panels</text>
-
-    <rect x="660" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#34d399" stroke-opacity="0.5"/>
-    <text x="674" y="26" fill="#6ee7b7" font-size="11" font-weight="800">05 · TRANSIT</text>
-    <text x="674" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Night Train</text>
-    <text x="674" y="66" fill="#94a3b8" font-size="11">Sunset to sunrise</text>
-
-    <rect x="825" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#c084fc" stroke-opacity="0.5"/>
-    <text x="839" y="26" fill="#d8b4fe" font-size="11" font-weight="800">06 · VINYL</text>
-    <text x="839" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Record Shop</text>
-    <text x="839" y="66" fill="#94a3b8" font-size="11">Scratch &amp; crossfade</text>
-
-    <rect x="990" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#fbbf24" stroke-opacity="0.5"/>
-    <text x="1004" y="26" fill="#fcd34d" font-size="11" font-weight="800">07 · GAME</text>
-    <text x="1004" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Pixel Town</text>
-    <text x="1004" y="66" fill="#94a3b8" font-size="11">Jump &amp; collect coins</text>
+  <!-- Other 6 worlds -->
+  <text x="430" y="148" fill="#161513" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">AND SIX OTHER INTERACTIVE EDITIONS OF THE SAME WORK:</text>
+  <g transform="translate(430, 162)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">
+    <rect x="0" y="0" width="114" height="36" fill="#161513"/><text x="57" y="22" text-anchor="middle" fill="#f4eee1">Island World</text>
+    <rect x="122" y="0" width="114" height="36" fill="#ffffff" stroke="#161513" stroke-width="1.8"/><text x="179" y="22" text-anchor="middle" fill="#161513">Anime Cast</text>
+    <rect x="244" y="0" width="114" height="36" fill="#ffffff" stroke="#161513" stroke-width="1.8"/><text x="301" y="22" text-anchor="middle" fill="#161513">Manga Vol. 1</text>
+    <rect x="366" y="0" width="114" height="36" fill="#ffffff" stroke="#161513" stroke-width="1.8"/><text x="423" y="22" text-anchor="middle" fill="#161513">Night Train</text>
+    <rect x="488" y="0" width="118" height="36" fill="#ffffff" stroke="#161513" stroke-width="1.8"/><text x="547" y="22" text-anchor="middle" fill="#161513">Record Shop</text>
+    <rect x="614" y="0" width="114" height="36" fill="#ffffff" stroke="#161513" stroke-width="1.8"/><text x="671" y="22" text-anchor="middle" fill="#161513">Pixel Town</text>
   </g>
 </svg>
