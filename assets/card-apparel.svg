@@ -1,31 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="Apparel Classification — PyTorch Benchmark">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" width="580" height="220" role="img" aria-label="Apparel Classification — 86.47% ViT-B/16">
   <defs>
-    <clipPath id="aClip"><rect x="2" y="2" width="576" height="241" rx="10"/></clipPath>
+    <clipPath id="aC"><rect x="2" y="2" width="576" height="216" rx="12"/></clipPath>
     <style>
-      .scan { animation: sc 3.6s ease-in-out infinite alternate; }
-      @keyframes sc { 0% { transform: translateY(0px); } 100% { transform: translateY(112px); } }
+      .beam { animation: bm 3s ease-in-out infinite alternate; }
+      .dial { animation: dl 8s linear infinite; transform-origin: 472px 110px; }
+      @keyframes bm { 0% { transform: translateY(0); } 100% { transform: translateY(120px); } }
+      @keyframes dl { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     </style>
   </defs>
-  <g clip-path="url(#aClip)">
-    <rect x="2" y="2" width="576" height="241" rx="10" fill="#e8477d"/>
-    <!-- Split Garment Silhouette on Right -->
-    <g transform="translate(384, 34)">
-      <path fill="#ffd23f" d="M52 0L0 34l18 38 22-12v116h112V60l22 12 18-38L140 0c-16 18-72 18-88 0z"/>
-      <path fill="#2a0b1c" d="M40 176V60L18 72 0 34 52 0c8 9 25 14 44 14v162z"/>
-      <line class="scan" x1="-6" y1="24" x2="196" y2="24" stroke="#ffffff" stroke-width="3" opacity="0.85"/>
+  <g clip-path="url(#aC)">
+    <rect x="2" y="2" width="576" height="216" rx="12" fill="#3b0c22"/>
+    <g transform="translate(390, 34)">
+      <path fill="#ffd23f" d="M48 0L0 32l16 34 20-10v104h96V56l20 10 16-34L120 0c-14 16-58 16-72 0z"/>
+      <line class="beam" x1="-10" y1="16" x2="178" y2="16" stroke="#ff3b5c" stroke-width="4"/>
     </g>
-
-    <text x="26" y="36" fill="#2a0b1c" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">COMPUTER VISION &amp; EXPLAINABILITY</text>
-    <text x="26" y="76" fill="#2a0b1c" font-family="'Segoe UI', system-ui, sans-serif" font-size="30" font-weight="800" letter-spacing="-1">Apparel Classification</text>
-    <text x="26" y="106" fill="#ffd23f" font-family="Georgia, serif" font-size="14.5" font-weight="700">A garment photo → Indian, Western or both</text>
-    <text x="26" y="130" fill="#2a0b1c" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5" font-weight="600">86.47% ViT-B/16 accuracy on 451 held-out images.</text>
-
-    <g transform="translate(26, 196)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">
-      <rect x="0" y="0" width="76" height="26" fill="#2a0b1c"/><text x="38" y="17" text-anchor="middle" fill="#ffd23f">PyTorch</text>
-      <rect x="84" y="0" width="84" height="26" fill="#ffd23f"/><text x="126" y="17" text-anchor="middle" fill="#2a0b1c">ViT-B/16</text>
-      <rect x="176" y="0" width="90" height="26" fill="#ffd23f"/><text x="221" y="17" text-anchor="middle" fill="#2a0b1c">Grad-CAM</text>
-      <rect x="274" y="0" width="78" height="26" fill="#2a0b1c"/><text x="313" y="17" text-anchor="middle" fill="#ffffff">18 tests</text>
-    </g>
+    <circle class="dial" cx="472" cy="110" r="88" fill="none" stroke="#ff6ea1" stroke-width="2" stroke-dasharray="18 14"/>
+    <text x="28" y="84" fill="#fff6f9" font-family="'Segoe UI', system-ui, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.5">Apparel ML</text>
+    <text x="30" y="122" fill="#ffd23f" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800">86.47% VIT-B/16 · GRAD-CAM XAI</text>
+    <rect x="30" y="154" width="110" height="28" rx="6" fill="#ff6ea1"/>
+    <text x="85" y="172" text-anchor="middle" fill="#2a0b1c" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800">18 TESTS ↗</text>
   </g>
-  <rect x="2" y="2" width="576" height="241" rx="10" fill="none" stroke="#161513" stroke-width="2.5"/>
+  <rect x="2" y="2" width="576" height="216" rx="12" fill="none" stroke="#ff6ea1" stroke-opacity="0.45" stroke-width="2"/>
 </svg>

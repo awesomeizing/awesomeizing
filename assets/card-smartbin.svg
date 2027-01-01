@@ -1,33 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="SmartBin+ — IoT Waste Monitoring">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" width="580" height="220" role="img" aria-label="SmartBin+ — 4 bins, ESP32">
   <defs>
+    <clipPath id="sC"><rect x="2" y="2" width="576" height="216" rx="12"/></clipPath>
     <style>
-      .binA { animation: bA 3s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      .binB { animation: bA 3.5s ease-in-out 0.6s infinite alternate; transform-box: fill-box; transform-origin: bottom; }
-      @keyframes bA { 0% { transform: scaleY(0.92); } 100% { transform: scaleY(1.06); } }
+      .trk { animation: dr 6s linear infinite; }
+      .sn { animation: sn 1.8s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+      .b1 { animation: bn 2.4s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: bottom; }
+      @keyframes dr { 0% { transform: translateX(-140px); } 100% { transform: translateX(640px); } }
+      @keyframes sn { 0% { transform: scale(0.5); opacity: 0.9; } 100% { transform: scale(1.6); opacity: 0; } }
+      @keyframes bn { 0% { transform: scaleY(0.88); } 100% { transform: scaleY(1.06); } }
     </style>
   </defs>
-  <rect x="2" y="2" width="576" height="241" rx="10" fill="#f2c230" stroke="#161513" stroke-width="2.5"/>
-  <text x="26" y="36" fill="#17321f" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">IOT &amp; ROUTE OPTIMIZATION</text>
-  <text x="26" y="78" fill="#17321f" font-family="'Segoe UI', system-ui, sans-serif" font-size="36" font-weight="800" letter-spacing="-1.5">SmartBin+</text>
-  <text x="26" y="106" fill="#17321f" font-family="Georgia, serif" font-size="14.5">How full each bin is → a collection route</text>
-  <text x="26" y="130" fill="#17321f" opacity="0.82" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">4 ultrasonic bins on one ESP32. 2 s sense / 60 s upload.</text>
-
-  <!-- 4 Bin Columns on Right -->
-  <g transform="translate(388, 30)">
-    <rect x="0" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
-    <rect class="binA" x="0" y="110" width="34" height="36" fill="#1f8a5b"/>
-    <rect x="44" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
-    <rect class="binB" x="44" y="62" width="34" height="84" fill="#17321f"/>
-    <rect x="88" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
-    <rect class="binA" x="88" y="22" width="34" height="124" fill="#e8472b"/>
-    <rect x="132" y="0" width="34" height="146" fill="#fff4cc" stroke="#17321f" stroke-width="2"/>
-    <rect class="binB" x="132" y="86" width="34" height="60" fill="#1f8a5b"/>
+  <g clip-path="url(#sC)">
+    <rect x="2" y="2" width="576" height="216" rx="12" fill="#0d2621"/>
+    <!-- Bin Towers -->
+    <g transform="translate(362, 34)">
+      <rect class="b1" x="0" y="74" width="36" height="60" rx="4" fill="#4ce0a0"/>
+      <rect class="b1" x="48" y="42" width="36" height="92" rx="4" fill="#f2c230"/>
+      <rect class="b1" x="96" y="14" width="36" height="120" rx="4" fill="#ff4b36"/>
+      <rect class="b1" x="144" y="56" width="36" height="78" rx="4" fill="#4ce0a0"/>
+      <circle class="sn" cx="114" cy="4" r="14" fill="none" stroke="#4ce0a0" stroke-width="2.5"/>
+    </g>
+    <!-- Road + Moving Truck -->
+    <rect x="0" y="182" width="580" height="38" fill="#061210"/>
+    <g class="trk" transform="translate(0, 152)">
+      <rect x="0" y="0" width="56" height="26" rx="4" fill="#4ce0a0"/>
+      <rect x="58" y="8" width="24" height="18" rx="4" fill="#f7f1e3"/>
+      <circle cx="14" cy="27" r="6" fill="#111"/><circle cx="70" cy="27" r="6" fill="#111"/>
+    </g>
+    <text x="28" y="84" fill="#f7f1e3" font-family="'Segoe UI', system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5">SmartBin+</text>
+    <text x="30" y="122" fill="#4ce0a0" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800">4 BINS · ESP32 · LIVE ROUTE</text>
   </g>
-
-  <g transform="translate(26, 196)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">
-    <rect x="0" y="0" width="84" height="26" fill="#17321f"/><text x="42" y="17" text-anchor="middle" fill="#fff4cc">ESP32 C++</text>
-    <rect x="92" y="0" width="66" height="26" fill="#fff4cc" stroke="#17321f" stroke-width="1.5"/><text x="125" y="17" text-anchor="middle" fill="#17321f">React</text>
-    <rect x="166" y="0" width="80" height="26" fill="#fff4cc" stroke="#17321f" stroke-width="1.5"/><text x="206" y="17" text-anchor="middle" fill="#17321f">Firebase</text>
-    <rect x="254" y="0" width="76" height="26" fill="#e8472b"/><text x="292" y="17" text-anchor="middle" fill="#fff4cc">Live ↗</text>
-  </g>
+  <rect x="2" y="2" width="576" height="216" rx="12" fill="none" stroke="#4ce0a0" stroke-opacity="0.45" stroke-width="2"/>
 </svg>

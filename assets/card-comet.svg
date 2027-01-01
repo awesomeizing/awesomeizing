@@ -1,37 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="Comet SEO Audit — Technical SEO">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" width="580" height="220" role="img" aria-label="Comet SEO Audit — 825 alt gaps">
   <defs>
-    <clipPath id="cClip"><rect x="2" y="2" width="576" height="241" rx="10"/></clipPath>
+    <clipPath id="cC"><rect x="2" y="2" width="576" height="216" rx="12"/></clipPath>
     <style>
-      .comet { animation: cm 4s ease-in-out infinite alternate; }
-      @keyframes cm { 0% { transform: translate(-8px, -6px); } 100% { transform: translate(6px, 6px); } }
+      .cm { animation: cm 3.8s linear infinite; }
+      @keyframes cm { 0% { transform: translate(-180px, -90px); opacity: 0; } 20%, 80% { opacity: 1; } 100% { transform: translate(120px, 90px); opacity: 0; } }
     </style>
   </defs>
-  <g clip-path="url(#cClip)">
-    <rect x="2" y="2" width="576" height="241" rx="10" fill="#0f8a80"/>
-    <!-- Crawl Grid + Comet on Right -->
-    <g transform="translate(384, 34)">
-      <rect x="0" y="0" width="168" height="12" fill="#ffcf5c"/>
-      <rect x="0" y="22" width="168" height="12" fill="#ffcf5c"/>
-      <rect x="0" y="44" width="112" height="12" fill="#ffcf5c"/>
-      <rect x="0" y="66" width="168" height="12" fill="#0a5f59"/>
-      <rect x="0" y="88" width="168" height="12" fill="#0a5f59"/>
-      <g class="comet">
-        <circle cx="132" cy="128" r="28" fill="#fdf5dc"/>
-        <path fill="#fdf5dc" d="M112 108 L26 24 L106 126 Z"/>
-      </g>
+  <g clip-path="url(#cC)">
+    <rect x="2" y="2" width="576" height="216" rx="12" fill="#072e2b"/>
+    <g transform="translate(360, 34)" opacity="0.4">
+      <rect x="0" y="0" width="32" height="20" fill="#ffcf5c"/><rect x="40" y="0" width="32" height="20" fill="#ffcf5c"/><rect x="80" y="0" width="32" height="20" fill="#5cf2d6"/><rect x="120" y="0" width="32" height="20" fill="#ffcf5c"/>
+      <rect x="0" y="28" width="32" height="20" fill="#5cf2d6"/><rect x="40" y="28" width="32" height="20" fill="#ffcf5c"/><rect x="80" y="28" width="32" height="20" fill="#ffcf5c"/><rect x="120" y="28" width="32" height="20" fill="#5cf2d6"/>
+      <rect x="0" y="56" width="32" height="20" fill="#ffcf5c"/><rect x="40" y="56" width="32" height="20" fill="#5cf2d6"/><rect x="80" y="56" width="32" height="20" fill="#ffcf5c"/><rect x="120" y="56" width="32" height="20" fill="#ffcf5c"/>
     </g>
-
-    <text x="26" y="36" fill="#ffcf5c" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">TECHNICAL SEO · INDEPENDENT AUDIT</text>
-    <text x="26" y="78" fill="#fdf5dc" font-family="'Segoe UI', system-ui, sans-serif" font-size="34" font-weight="800" letter-spacing="-1.2">Comet SEO Audit</text>
-    <text x="26" y="106" fill="#ffcf5c" font-family="Georgia, serif" font-size="14.5" font-weight="700">A crawl of a real store → a 90-day plan</text>
-    <text x="26" y="130" fill="#fdf5dc" opacity="0.9" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">825 of 1,444 images lacked alt text. 8-tab workbook.</text>
-
-    <g transform="translate(26, 196)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">
-      <rect x="0" y="0" width="72" height="26" fill="#fdf5dc"/><text x="36" y="17" text-anchor="middle" fill="#0f8a80">Python</text>
-      <rect x="80" y="0" width="102" height="26" fill="#ffcf5c"/><text x="131" y="17" text-anchor="middle" fill="#161513">Lighthouse</text>
-      <rect x="190" y="0" width="96" height="26" fill="#fdf5dc"/><text x="238" y="17" text-anchor="middle" fill="#0f8a80">8-Tab XLSX</text>
-      <rect x="294" y="0" width="94" height="26" fill="#0a5f59"/><text x="341" y="17" text-anchor="middle" fill="#fdf5dc">90d Plan</text>
+    <g class="cm">
+      <polygon points="460,110 340,40 442,126" fill="#fff6d6" opacity="0.8"/>
+      <circle cx="460" cy="116" r="18" fill="#ffcf56"/>
     </g>
+    <text x="28" y="84" fill="#fdf5dc" font-family="'Segoe UI', system-ui, sans-serif" font-size="42" font-weight="800" letter-spacing="-1.5">Comet SEO</text>
+    <text x="30" y="122" fill="#5cf2d6" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800">28 PAGES · 825 / 1,444 ALT GAPS</text>
+    <rect x="30" y="154" width="122" height="28" rx="6" fill="#5cf2d6"/>
+    <text x="91" y="172" text-anchor="middle" fill="#072e2b" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800">90D ROADMAP ↗</text>
   </g>
-  <rect x="2" y="2" width="576" height="241" rx="10" fill="none" stroke="#161513" stroke-width="2.5"/>
+  <rect x="2" y="2" width="576" height="216" rx="12" fill="none" stroke="#5cf2d6" stroke-opacity="0.45" stroke-width="2"/>
 </svg>

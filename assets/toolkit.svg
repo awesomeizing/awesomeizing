@@ -1,23 +1,5 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 185" width="1200" height="185" role="img" aria-label="Toolkit and Certifications">
-  <rect x="2" y="2" width="1196" height="181" rx="10" fill="#f4eee1" stroke="#161513" stroke-width="2.5"/>
-  <text x="28" y="34" fill="#bf3b26" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">STACK &amp; VERIFIED CREDENTIALS</text>
-  <line x1="28" y1="46" x2="1172" y2="46" stroke="#161513" stroke-width="1.5" opacity="0.25"/>
-
-  <g font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="700">
-    <text x="28" y="76" fill="#4b4740">Languages</text>
-    <text x="150" y="76" fill="#161513">TypeScript · JavaScript (Node.js) · Python · C++ (ESP32) · SQL · Kotlin</text>
-
-    <text x="28" y="102" fill="#4b4740">Systems &amp; ML</text>
-    <text x="150" y="102" fill="#161513">React · Electron · Astro · PostgreSQL · SQLite WAL · Supabase · Firebase · PyTorch · Grad-CAM · Faster-Whisper · ONNX · FFmpeg · Puppeteer</text>
-
-    <text x="28" y="128" fill="#4b4740">Growth &amp; Cloud</text>
-    <text x="150" y="128" fill="#161513">Launch strategy · Meta Ads CPA modelling · Technical SEO · Lighthouse · Vercel · AWS (EC2, RDS)</text>
-  </g>
-
-  <line x1="28" y1="144" x2="1172" y2="144" stroke="#161513" stroke-width="1.5" opacity="0.2"/>
-  <g font-family="Georgia, serif" font-size="13.5" font-weight="700" fill="#161513">
-    <text x="28" y="168">B.E. CSE, Global Academy of Technology (Aug 2027)</text>
-    <text x="455" y="168">·  ML Specialization (DeepLearning.AI &amp; Stanford)</text>
-    <text x="860" y="168">·  AWS Cloud &amp; Digital Marketing (IntrnForte)</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 130" width="1200" height="130" role="img" aria-label="Toolkit and Credentials">
+  <rect x="2" y="2" width="1196" height="126" rx="12" fill="#0d0b14" stroke="#ffcf56" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="28" y="42" fill="#ffcf56" font-family="'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="800">B.E. CSE · BENGALURU (AUG 2027)  ·  STANFORD / DEEPLEARNING.AI ML  ·  AWS CLOUD  ·  DIGITAL MARKETING</text>
+  <text x="28" y="88" fill="#f7f1e3" font-family="'Segoe UI', system-ui, sans-serif" font-size="18" font-weight="700">TypeScript · Python · C++ · Kotlin · React · Electron · PyTorch · FFmpeg · SQLite WAL · Firebase · Vercel</text>
 </svg>

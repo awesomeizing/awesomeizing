@@ -1,38 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 245" width="580" height="245" role="img" aria-label="VeilOps — Zero-Trust Observability">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 220" width="580" height="220" role="img" aria-label="VeilOps — 54 privacy tests">
   <defs>
-    <clipPath id="vClip"><rect x="2" y="2" width="576" height="241" rx="10"/></clipPath>
+    <clipPath id="vC"><rect x="2" y="2" width="576" height="216" rx="12"/></clipPath>
     <style>
-      .ring { animation: pr 3.2s ease-in-out infinite alternate; transform-box: fill-box; transform-origin: center; }
-      @keyframes pr { 0% { transform: scale(0.96); } 100% { transform: scale(1.04); } }
+      .pRed { animation: rP 2.6s linear infinite; }
+      .pCyan { animation: cP 2.8s linear infinite; }
+      .sh { animation: sh 2s ease-in-out infinite alternate; }
+      @keyframes rP { 0% { transform: translateX(0); opacity: 1; } 55% { transform: translateX(145px); opacity: 1; } 60% { transform: translateX(150px); opacity: 0; } 100% { transform: translateX(150px); opacity: 0; } }
+      @keyframes cP { 0% { transform: translateX(0); opacity: 0.4; } 50% { opacity: 1; } 100% { transform: translateX(300px); opacity: 0.2; } }
+      @keyframes sh { 0% { stroke-opacity: 0.45; } 100% { stroke-opacity: 1; } }
     </style>
   </defs>
-  <g clip-path="url(#vClip)">
-    <rect x="2" y="2" width="576" height="241" rx="10" fill="#14233f"/>
-    <!-- Concentric Rings on Right -->
-    <g class="ring" transform="translate(465, 132)">
-      <circle cx="0" cy="0" r="96" fill="#7fd0ff"/>
-      <circle cx="0" cy="0" r="76" fill="#14233f"/>
-      <circle cx="0" cy="0" r="56" fill="#7fd0ff"/>
-      <circle cx="0" cy="0" r="36" fill="#14233f"/>
-      <circle cx="0" cy="0" r="16" fill="#7fd0ff"/>
+  <g clip-path="url(#vC)">
+    <rect x="2" y="2" width="576" height="216" rx="12" fill="#0d1830"/>
+    <!-- Animated Data Stream -->
+    <g transform="translate(260, 0)">
+      <line class="sh" x1="154" y1="16" x2="154" y2="204" stroke="#ff5c5c" stroke-width="4"/>
+      <rect class="pRed" x="0" y="54" width="38" height="14" rx="3" fill="#ff5c5c"/>
+      <rect class="pRed" x="24" y="138" width="38" height="14" rx="3" fill="#ff5c5c"/>
+      <rect class="pCyan" x="0" y="96" width="38" height="14" rx="3" fill="#7fd0ff"/>
+      <rect class="pCyan" x="-40" y="170" width="38" height="14" rx="3" fill="#7fd0ff"/>
     </g>
-    <!-- Redaction Stripe -->
-    <rect x="355" y="114" width="223" height="34" fill="#ff5c5c"/>
-    <rect x="372" y="125" width="54" height="12" fill="#14233f"/>
-    <rect x="436" y="125" width="38" height="12" fill="#14233f"/>
-    <rect x="484" y="125" width="70" height="12" fill="#14233f"/>
-
-    <text x="26" y="36" fill="#7fd0ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5" font-weight="800">ZERO-TRUST OBSERVABILITY · CICADA 2026</text>
-    <text x="26" y="78" fill="#eaf2ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="36" font-weight="800" letter-spacing="-1.5">VeilOps</text>
-    <text x="26" y="106" fill="#7fd0ff" font-family="Georgia, serif" font-size="14.5">Raw logs → metadata safe to send</text>
-    <text x="26" y="130" fill="#eaf2ff" opacity="0.86" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">54 tests · Local redaction &amp; SHA-256 Signal Passport.</text>
-
-    <g transform="translate(26, 196)" font-family="'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="800">
-      <rect x="0" y="0" width="76" height="26" fill="#7fd0ff"/><text x="38" y="17" text-anchor="middle" fill="#14233f">Node.js</text>
-      <rect x="84" y="0" width="96" height="26" fill="#eaf2ff"/><text x="132" y="17" text-anchor="middle" fill="#14233f">SQLite WAL</text>
-      <rect x="188" y="0" width="84" height="26" fill="#eaf2ff"/><text x="230" y="17" text-anchor="middle" fill="#14233f">Supabase</text>
-      <rect x="280" y="0" width="76" height="26" fill="#ff5c5c"/><text x="318" y="17" text-anchor="middle" fill="#eaf2ff">Live ↗</text>
-    </g>
+    <text x="28" y="84" fill="#eaf2ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="44" font-weight="800" letter-spacing="-1.5">VeilOps</text>
+    <text x="30" y="122" fill="#7fd0ff" font-family="'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="800">54 TESTS · ZERO-TRUST SCRUBBER</text>
+    <rect x="30" y="154" width="110" height="28" rx="6" fill="#ff5c5c"/>
+    <text x="85" y="172" text-anchor="middle" fill="#ffffff" font-family="'Segoe UI', sans-serif" font-size="12" font-weight="800">LIVE APP ↗</text>
   </g>
-  <rect x="2" y="2" width="576" height="241" rx="10" fill="none" stroke="#161513" stroke-width="2.5"/>
+  <rect x="2" y="2" width="576" height="216" rx="12" fill="none" stroke="#7fd0ff" stroke-opacity="0.45" stroke-width="2"/>
 </svg>
