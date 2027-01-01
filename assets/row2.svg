@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="150" viewBox="0 0 820 150" role="img" aria-label="Measured growth and Seven playable worlds">
+  
+  <defs>
+    <filter id="glow" x="-25%" y="-60%" width="150%" height="220%">
+      <feGaussianBlur stdDeviation="3" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#070a15"/>
+      <stop offset="65%" stop-color="#111a3b"/>
+      <stop offset="100%" stop-color="#22193c"/>
+    </linearGradient>
+    <linearGradient id="cardbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111735"/>
+      <stop offset="100%" stop-color="#1c153a"/>
+    </linearGradient>
+    <linearGradient id="haze" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ff5e78" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#ff5e78" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+
+  
+    <g transform="translate(0, 0)">
+      <clipPath id="cl0"><rect x="1" y="1" width="398" height="148" rx="14"/></clipPath>
+      <g clip-path="url(#cl0)">
+        <rect width="400" height="150" fill="url(#cardbg)"/>
+        <circle cx="360" cy="12" r="90" fill="#4ce0a0" opacity="0.14" filter="url(#soft)"/>
+        <rect x="0" y="129" width="44" height="21" fill="#0a0e22" opacity="0.92"/><rect x="46" y="132" width="28" height="18" fill="#0a0e22" opacity="0.92"/><rect x="75" y="135" width="23" height="15" fill="#0a0e22" opacity="0.92"/><rect x="85" y="140" width="3" height="4" fill="#ff5e78" opacity="0.65"/><rect x="101" y="138" width="32" height="12" fill="#0a0e22" opacity="0.92"/><rect x="133" y="133" width="33" height="17" fill="#0a0e22" opacity="0.92"/><rect x="168" y="135" width="38" height="15" fill="#0a0e22" opacity="0.92"/><rect x="184" y="140" width="3" height="4" fill="#ff5e78" opacity="0.65"/><rect x="207" y="134" width="39" height="16" fill="#0a0e22" opacity="0.92"/><rect x="246" y="131" width="33" height="19" fill="#0a0e22" opacity="0.92"/><rect x="260" y="136" width="3" height="4" fill="#ffc65c" opacity="0.65"/><rect x="282" y="138" width="29" height="12" fill="#0a0e22" opacity="0.92"/><rect x="315" y="140" width="43" height="10" fill="#0a0e22" opacity="0.92"/><rect x="359" y="129" width="43" height="21" fill="#0a0e22" opacity="0.92"/>
+        <line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M63,-12 L27,164" dur="1.00s" begin="-0.87s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M420,-12 L384,164" dur="1.05s" begin="-0.55s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M206,-12 L170,164" dur="1.21s" begin="-0.64s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M362,-12 L326,164" dur="1.13s" begin="-1.18s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M212,-12 L176,164" dur="1.26s" begin="-0.56s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M235,-12 L199,164" dur="1.07s" begin="-1.01s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M271,-12 L235,164" dur="1.26s" begin="-0.46s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M234,-12 L198,164" dur="0.98s" begin="-0.79s" repeatCount="indefinite"/></line><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M150,-6 q36,68 33,164" dur="9.4s" begin="-2.8s" repeatCount="indefinite"/></rect><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M45,-6 q36,68 45,164" dur="13.8s" begin="-5.2s" repeatCount="indefinite"/></rect><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M98,-6 q36,68 31,164" dur="10.4s" begin="-3.7s" repeatCount="indefinite"/></rect><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M209,-6 q36,68 46,164" dur="13.4s" begin="-0.7s" repeatCount="indefinite"/></rect>
+      </g>
+      <rect x="1" y="1" width="398" height="148" rx="14" fill="none" stroke="#4ce0a0" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="20" y="29" width="92" height="92" rx="12" fill="#0b0d1e" stroke="#4ce0a0" stroke-opacity="0.38"/>
+      <g transform="translate(28, 37)">
+    <rect x="12" y="44" width="10" height="22" rx="2" fill="#4ce0a0"><animate attributeName="height" values="14;26;14" dur="2.2s" repeatCount="indefinite"/><animate attributeName="y" values="52;40;52" dur="2.2s" repeatCount="indefinite"/></rect>
+    <rect x="28" y="30" width="10" height="36" rx="2" fill="#ffc65c"><animate attributeName="height" values="28;40;28" dur="2.6s" repeatCount="indefinite"/><animate attributeName="y" values="38;26;38" dur="2.6s" repeatCount="indefinite"/></rect>
+    <rect x="44" y="18" width="10" height="48" rx="2" fill="#ff5e78"><animate attributeName="height" values="36;50;36" dur="2s" repeatCount="indefinite"/><animate attributeName="y" values="30;16;30" dur="2s" repeatCount="indefinite"/></rect>
+    <rect x="60" y="36" width="10" height="30" rx="2" fill="#3ee6ff"/></g>
+      <text x="128" y="54" fill="#f7f1e3" font-family="'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="800">Measured growth</text>
+      <text x="128" y="80" fill="#c7d0eb" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">Python crawls, Lighthouse runs</text>
+      <text x="128" y="100" fill="#c7d0eb" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">and Meta Ads CPA models</text>
+      <text x="128" y="120" fill="#8f9cc4" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">before a rupee is spent.</text>
+    </g>
+  
+    <g transform="translate(420, 0)">
+      <clipPath id="cl420"><rect x="1" y="1" width="398" height="148" rx="14"/></clipPath>
+      <g clip-path="url(#cl420)">
+        <rect width="400" height="150" fill="url(#cardbg)"/>
+        <circle cx="360" cy="12" r="90" fill="#c084fc" opacity="0.14" filter="url(#soft)"/>
+        <rect x="0" y="136" width="33" height="14" fill="#0a0e22" opacity="0.92"/><rect x="36" y="129" width="39" height="21" fill="#0a0e22" opacity="0.92"/><rect x="52" y="134" width="3" height="4" fill="#ffc65c" opacity="0.65"/><rect x="79" y="130" width="37" height="20" fill="#0a0e22" opacity="0.92"/><rect x="120" y="139" width="35" height="11" fill="#0a0e22" opacity="0.92"/><rect x="157" y="135" width="33" height="15" fill="#0a0e22" opacity="0.92"/><rect x="171" y="140" width="3" height="4" fill="#ff5e78" opacity="0.65"/><rect x="191" y="140" width="36" height="10" fill="#0a0e22" opacity="0.92"/><rect x="230" y="139" width="26" height="11" fill="#0a0e22" opacity="0.92"/><rect x="259" y="141" width="31" height="9" fill="#0a0e22" opacity="0.92"/><rect x="292" y="129" width="42" height="21" fill="#0a0e22" opacity="0.92"/><rect x="334" y="133" width="31" height="17" fill="#0a0e22" opacity="0.92"/><rect x="347" y="138" width="3" height="4" fill="#ffc65c" opacity="0.65"/><rect x="367" y="131" width="25" height="19" fill="#0a0e22" opacity="0.92"/><rect x="393" y="139" width="35" height="11" fill="#0a0e22" opacity="0.92"/>
+        <line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M221,-12 L185,164" dur="0.99s" begin="-0.82s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M118,-12 L82,164" dur="1.43s" begin="-0.17s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M384,-12 L348,164" dur="1.04s" begin="-0.31s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M415,-12 L379,164" dur="0.91s" begin="-1.19s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M141,-12 L105,164" dur="1.06s" begin="-0.88s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M137,-12 L101,164" dur="0.96s" begin="-0.12s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M245,-12 L209,164" dur="1.15s" begin="-0.04s" repeatCount="indefinite"/></line><line x1="0" y1="0" x2="-3" y2="9" stroke="#8fb4ff" opacity="0.16" stroke-width="1"><animateMotion path="M102,-12 L66,164" dur="1.36s" begin="-0.87s" repeatCount="indefinite"/></line><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M356,-6 q36,68 50,164" dur="13.4s" begin="-5.0s" repeatCount="indefinite"/></rect><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M52,-6 q36,68 37,164" dur="10.0s" begin="-9.0s" repeatCount="indefinite"/></rect><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M399,-6 q36,68 71,164" dur="10.6s" begin="-10.1s" repeatCount="indefinite"/></rect><rect width="3.5" height="3.5" rx="1" fill="#ff9fcd" opacity="0.78"><animateMotion path="M152,-6 q36,68 57,164" dur="13.5s" begin="-7.3s" repeatCount="indefinite"/></rect>
+      </g>
+      <rect x="1" y="1" width="398" height="148" rx="14" fill="none" stroke="#c084fc" stroke-opacity="0.45" stroke-width="1.5"/>
+      <rect x="20" y="29" width="92" height="92" rx="12" fill="#0b0d1e" stroke="#c084fc" stroke-opacity="0.38"/>
+      <g transform="translate(28, 37)">
+    <circle cx="38" cy="38" r="26" fill="#18122e" stroke="#c084fc" stroke-width="2.5"/>
+    <circle cx="38" cy="38" r="10" fill="#ffc65c"/>
+    <path d="M38 38 L22 20 A24 24 0 0 1 38 14 Z" fill="#ffffff" opacity="0.25">
+      <animateTransform attributeName="transform" type="rotate" from="0 38 38" to="360 38 38" dur="5s" repeatCount="indefinite"/>
+    </path></g>
+      <text x="128" y="54" fill="#f7f1e3" font-family="'Segoe UI', system-ui, sans-serif" font-size="18.5" font-weight="800">Seven playable worlds</text>
+      <text x="128" y="80" fill="#c7d0eb" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">I rebuilt the same six builds</text>
+      <text x="128" y="100" fill="#c7d0eb" font-family="'Segoe UI', system-ui, sans-serif" font-size="13">as a woodblock scroll, anime,</text>
+      <text x="128" y="120" fill="#8f9cc4" font-family="'Segoe UI', system-ui, sans-serif" font-size="12.5">pixel game, train and 3D sea.</text>
+    </g>
+</svg>
