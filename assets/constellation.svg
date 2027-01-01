@@ -1,23 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-label="Sukesh's Constellation — Six Talents across Systems, AI, and Growth">
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="270" viewBox="0 0 1000 270" role="img" aria-label="Sukesh's Character Constellation — Kaedehara Kazuha Stella Fortuna">
   
   <defs>
     <linearGradient id="teyvatSky" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#070d1f"/>
-      <stop offset="52%" stop-color="#132548"/>
-      <stop offset="100%" stop-color="#223e5e"/>
+      <stop offset="0%" stop-color="#060b1d"/>
+      <stop offset="52%" stop-color="#122347"/>
+      <stop offset="100%" stop-color="#223e60"/>
     </linearGradient>
     <linearGradient id="goldGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#ffe7a3"/>
+      <stop offset="0%" stop-color="#ffeaa8"/>
       <stop offset="50%" stop-color="#d8b467"/>
       <stop offset="100%" stop-color="#a88038"/>
     </linearGradient>
     <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0b1228"/>
-      <stop offset="100%" stop-color="#142244"/>
+      <stop offset="0%" stop-color="#0a1126"/>
+      <stop offset="100%" stop-color="#15244a"/>
     </linearGradient>
-    <radialGradient id="celestiaGlow" cx="0.72" cy="0.34" r="0.5">
-      <stop offset="0%" stop-color="#ffe59e" stop-opacity="0.28"/>
-      <stop offset="60%" stop-color="#5ce1ff" stop-opacity="0.08"/>
+    <linearGradient id="electroGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#180f36"/>
+      <stop offset="55%" stop-color="#261852"/>
+      <stop offset="100%" stop-color="#0b1228"/>
+    </linearGradient>
+    <radialGradient id="celestiaGlow" cx="0.72" cy="0.34" r="0.52">
+      <stop offset="0%" stop-color="#ffe59e" stop-opacity="0.3"/>
+      <stop offset="60%" stop-color="#5ce1ff" stop-opacity="0.09"/>
       <stop offset="100%" stop-color="#070d1f" stop-opacity="0"/>
     </radialGradient>
     <filter id="gGlow" x="-30%" y="-30%" width="160%" height="160%">
@@ -29,108 +34,124 @@
     </filter>
   </defs>
 
-  <clipPath id="cc"><rect x="1" y="1" width="998" height="248" rx="14"/></clipPath>
+  <clipPath id="cc"><rect x="1" y="1" width="998" height="268" rx="16"/></clipPath>
   <g clip-path="url(#cc)">
-    <rect width="1000" height="250" fill="url(#cardGrad)"/>
-    <circle cx="190" cy="128" r="140" fill="#5ce1ff" opacity="0.1" filter="url(#softBlur)"/>
+    <rect width="1000" height="270" fill="url(#cardGrad)"/>
+    <circle cx="188" cy="138" r="140" fill="#6ee7d8" opacity="0.11" filter="url(#softBlur)"/>
     <circle cx="820" cy="50" r="150" fill="#ffe59e" opacity="0.08" filter="url(#softBlur)"/>
-    <g opacity="0.85">
+    <g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#7fe3ff" filter="url(#gGlow)"/>
-      <animateMotion path="M763,54 q8,-43 15,-87 q-7,44 0,0" dur="8.4s" begin="-1.3s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+      <animateMotion path="M763,57 q8,-43 15,-87 q-7,44 0,0" dur="8.4s" begin="-1.3s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#ffe59e" filter="url(#gGlow)"/>
-      <animateMotion path="M196,162 q-13,-35 -27,-70 q14,35 0,0" dur="10.7s" begin="-5.6s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+      <animateMotion path="M196,176 q-13,-35 -27,-70 q14,35 0,0" dur="10.7s" begin="-5.6s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#7fe3ff" filter="url(#gGlow)"/>
-      <animateMotion path="M541,134 q23,-38 46,-77 q-23,39 0,0" dur="10.8s" begin="-3.7s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+      <animateMotion path="M541,145 q23,-38 46,-77 q-23,39 0,0" dur="10.8s" begin="-3.7s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#ffe59e" filter="url(#gGlow)"/>
-      <animateMotion path="M669,134 q16,-23 32,-47 q-16,24 0,0" dur="9.0s" begin="-5.2s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+      <animateMotion path="M669,145 q16,-23 32,-47 q-16,24 0,0" dur="9.0s" begin="-5.2s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#7fe3ff" filter="url(#gGlow)"/>
       <animateMotion path="M70,21 q-14,-44 -29,-88 q15,44 0,0" dur="6.7s" begin="-7.1s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#ffe59e" filter="url(#gGlow)"/>
-      <animateMotion path="M43,99 q-23,-29 -47,-58 q24,29 0,0" dur="8.2s" begin="-1.8s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+      <animateMotion path="M43,106 q-23,-29 -47,-58 q24,29 0,0" dur="8.2s" begin="-1.8s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#7fe3ff" filter="url(#gGlow)"/>
-      <animateMotion path="M549,72 q-2,-40 -4,-81 q2,41 0,0" dur="7.7s" begin="-7.3s" repeatCount="indefinite"/>
-    </g><g opacity="0.85">
+      <animateMotion path="M549,77 q-2,-40 -4,-81 q2,41 0,0" dur="7.7s" begin="-7.3s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
       <polygon points="0,-5 4,0 0,5 -4,0" fill="#ffe59e" filter="url(#gGlow)"/>
-      <animateMotion path="M830,99 q19,-36 38,-73 q-19,37 0,0" dur="6.5s" begin="-7.0s" repeatCount="indefinite"/>
+      <animateMotion path="M830,106 q19,-36 38,-73 q-19,37 0,0" dur="6.5s" begin="-7.0s" repeatCount="indefinite"/>
+    </g><g opacity="0.88">
+      <polygon points="0,-5 4,0 0,5 -4,0" fill="#7fe3ff" filter="url(#gGlow)"/>
+      <animateMotion path="M591,70 q5,-27 9,-54 q-4,27 0,0" dur="8.1s" begin="-5.8s" repeatCount="indefinite"/>
     </g>
 
-    <!-- Left: Interactive-Style Constellation Diagram -->
     <g>
-      <circle cx="190" cy="128" r="98" fill="none" stroke="#d8b467" stroke-opacity="0.18" stroke-dasharray="6 6"/>
-      <line x1="118" y1="68" x2="220" y2="48" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="220" y1="48" x2="296" y2="108" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="296" y1="108" x2="252" y2="192" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="252" y1="192" x2="144" y2="206" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="144" y1="206" x2="82" y2="140" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="82" y1="140" x2="118" y2="68" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="118" y1="68" x2="252" y2="192" stroke="#5ce1ff" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4"/><line x1="220" y1="48" x2="144" y2="206" stroke="#5ce1ff" stroke-opacity="0.35" stroke-width="1.2" stroke-dasharray="4 4"/>
+      <circle cx="188" cy="138" r="102" fill="none" stroke="#d8b467" stroke-opacity="0.22" stroke-dasharray="6 6"/>
+      <line x1="118" y1="66" x2="226" y2="46" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="226" y1="46" x2="304" y2="114" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="304" y1="114" x2="258" y2="206" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="258" y1="206" x2="146" y2="224" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="146" y1="224" x2="74" y2="146" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="74" y1="146" x2="118" y2="66" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.8"/><line x1="118" y1="66" x2="258" y2="206" stroke="#6ee7d8" stroke-opacity="0.4" stroke-width="1.3" stroke-dasharray="4 4"/><line x1="226" y1="46" x2="146" y2="224" stroke="#6ee7d8" stroke-opacity="0.4" stroke-width="1.3" stroke-dasharray="4 4"/>
+      <g transform="translate(188, 140)">
+    <polygon points="-62,-50 -48,-56 -52,-42" fill="#e64545"/>
+    <polygon points="66,-36 76,-28 60,-24" fill="#ff7364"/>
+    <polygon points="-68,36 -56,30 -60,44" fill="#e64545"/>
+    <path d="M-32,12 C-38,44 -38,66 -30,78 L30,78 C38,66 38,44 32,12 Z" fill="#a62424" stroke="#d8b467" stroke-width="1.5"/>
+    <path d="M-20,12 L0,38 L20,12 Z" fill="#171b2d"/>
+    <path d="M-26,14 C-10,24 10,24 26,14 L22,26 C8,34 -8,34 -22,26 Z" fill="#d97736"/>
+    <line x1="22" y1="-34" x2="38" y2="56" stroke="#d8b467" stroke-width="3.2"/>
+    <path d="M-12,-24 L12,-24 L12,-10 Q12,4 0,8 Q-12,4 -12,-10 Z" fill="#ffe1cb" stroke="#182038" stroke-width="1.3"/>
+    <path d="M-17,-14 C-20,-36 20,-36 18,-14 L12,-20 L6,-8 L1,-18 L-5,-8 L-11,-20 Z" fill="#f3eee3" stroke="#cbd5e1" stroke-width="1"/>
+    <path d="M3,-31 L9,-10 L13,-14 L7,-32 Z" fill="#d93829"/>
+    <ellipse cx="-4.8" cy="-10" rx="2.1" ry="2.7" fill="#d93829"/>
+    <ellipse cx="4.8" cy="-10" rx="2.1" ry="2.7" fill="#d93829"/>
+    <circle cx="-5.5" cy="-11" r="0.9" fill="#ffffff"/>
+    <circle cx="4.1" cy="-11" r="0.9" fill="#ffffff"/>
+  </g>
       <g>
-      <circle cx="118" cy="68" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
+      <circle cx="118" cy="66" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
         <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="0.00s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="118,62 122.08,68 118,74 113.92,68" fill="#ffe59e"/>
-      <text x="118" y="93" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C1</text>
+      <polygon points="118,60 122.08,66 118,72 113.92,66" fill="#ffe59e"/>
+      <text x="118" y="91" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C1</text>
     </g><g>
-      <circle cx="220" cy="48" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
+      <circle cx="226" cy="46" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
         <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="0.55s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="220,42 224.08,48 220,54 215.92,48" fill="#7fe3ff"/>
-      <text x="220" y="73" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C2</text>
+      <polygon points="226,40 230.08,46 226,52 221.92,46" fill="#6ee7d8"/>
+      <text x="226" y="71" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C2</text>
     </g><g>
-      <circle cx="296" cy="108" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
+      <circle cx="304" cy="114" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
         <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="1.10s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="296,102 300.08,108 296,114 291.92,108" fill="#ffe59e"/>
-      <text x="296" y="133" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C3</text>
+      <polygon points="304,108 308.08,114 304,120 299.92,114" fill="#ffe59e"/>
+      <text x="304" y="139" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C3</text>
     </g><g>
-      <circle cx="252" cy="192" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
+      <circle cx="258" cy="206" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
         <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="1.65s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="252,186 256.08,192 252,198 247.92,192" fill="#7fe3ff"/>
-      <text x="252" y="217" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C4</text>
+      <polygon points="258,200 262.08,206 258,212 253.92,206" fill="#6ee7d8"/>
+      <text x="258" y="231" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C4</text>
     </g><g>
-      <circle cx="144" cy="206" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
+      <circle cx="146" cy="224" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
         <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="2.20s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="144,200 148.08,206 144,212 139.92,206" fill="#ffe59e"/>
-      <text x="144" y="231" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C5</text>
+      <polygon points="146,218 150.08,224 146,230 141.92,224" fill="#ffe59e"/>
+      <text x="146" y="249" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C5</text>
     </g><g>
-      <circle cx="82" cy="140" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
+      <circle cx="74" cy="146" r="13" fill="#0c142e" stroke="#ffe59e" stroke-width="2" filter="url(#gGlow)">
         <animate attributeName="stroke-opacity" values="0.45;1;0.45" dur="3.6s" begin="2.75s" repeatCount="indefinite"/>
       </circle>
-      <polygon points="82,134 86.08,140 82,146 77.92,140" fill="#7fe3ff"/>
-      <text x="82" y="165" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C6</text>
+      <polygon points="74,140 78.08,146 74,152 69.92,146" fill="#6ee7d8"/>
+      <text x="74" y="171" text-anchor="middle" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="10" font-weight="700">C6</text>
     </g>
     </g>
 
-    <!-- Divider -->
-    <line x1="364" y1="28" x2="364" y2="222" stroke="#d8b467" stroke-opacity="0.32" stroke-width="1.2"/>
+    <line x1="366" y1="28" x2="366" y2="242" stroke="#d8b467" stroke-opacity="0.35" stroke-width="1.2"/>
 
-    <!-- Right: Personal Craft (Talks about Sukesh himself) -->
-    <text x="394" y="46" fill="#d8b467" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing="2">CONSTELLATION · SIX VIEWS OF THE CRAFT</text>
-    <text x="394" y="78" fill="#f6ecd4" font-family="Georgia, serif" font-size="24" font-weight="700">Built to run locally. Explained in public.</text>
+    <text x="394" y="48" fill="#6ee7d8" font-family="ui-monospace, Menlo, monospace" font-size="11.5" font-weight="800" letter-spacing="2">STELLA FORTUNA · KAZUHA &amp; SIX VIEWS</text>
+    <text x="394" y="82" fill="#f6ecd4" font-family="Georgia, serif" font-size="25" font-weight="700">Built to run locally. Explained in public.</text>
 
-    <g transform="translate(394, 102)" font-family="'Segoe UI', system-ui, sans-serif" font-size="13.5">
-      <text x="0" y="16" fill="#ffe59e" font-weight="800">C1  Local-first execution</text>
-      <text x="196" y="16" fill="#c7d0eb">Desktop pipelines, ESP32 sensors &amp; WAL outboxes that work offline.</text>
+    <g transform="translate(394, 108)" font-family="'Segoe UI', system-ui, sans-serif" font-size="14">
+      <text x="0" y="16" fill="#ffe59e" font-weight="800">C1  Local-first systems</text>
+      <text x="198" y="16" fill="#cbd5e1">Desktop pipelines, ESP32 nodes &amp; WAL outboxes that run offline.</text>
 
-      <text x="0" y="42" fill="#7fe3ff" font-weight="800">C2  Inspectable ML</text>
-      <text x="196" y="42" fill="#c7d0eb">PyTorch benchmarks checked with Grad-CAM &amp; attention rollout.</text>
+      <text x="0" y="44" fill="#7fe3ff" font-weight="800">C2  Inspectable AI / ML</text>
+      <text x="198" y="44" fill="#cbd5e1">PyTorch benchmarks audited with Grad-CAM &amp; attention rollout.</text>
 
-      <text x="0" y="68" fill="#ffe59e" font-weight="800">C3  Measured distribution</text>
-      <text x="196" y="68" fill="#c7d0eb">Python site crawls, Lighthouse audits &amp; Meta Ads CPA models.</text>
+      <text x="0" y="72" fill="#ffe59e" font-weight="800">C3  Measured distribution</text>
+      <text x="198" y="72" fill="#cbd5e1">Python SEO crawls, Lighthouse audits &amp; Meta Ads CPA models.</text>
 
-      <text x="0" y="94" fill="#7fe3ff" font-weight="800">C4  Playable storytelling</text>
-      <text x="196" y="94" fill="#c7d0eb">Same six builds told as woodblock, anime, manga, train, vinyl &amp; 3D.</text>
+      <text x="0" y="100" fill="#6ee7d8" font-weight="800">C4  7 interactive worlds</text>
+      <text x="198" y="100" fill="#cbd5e1">3D Genshin party active across Six Views &amp; 6 playful realms.</text>
     </g>
 
-    <text x="394" y="224" fill="#8f9cc4" font-family="ui-monospace, Menlo, monospace" font-size="11">B.E. CSE · GLOBAL ACADEMY OF TECHNOLOGY, BENGALURU (AUG 2027)  ·  EVERY CLAIM LINKS TO EVIDENCE</text>
+    <text x="394" y="242" fill="#8f9cc4" font-family="ui-monospace, Menlo, monospace" font-size="11">B.E. CSE · GLOBAL ACADEMY OF TECHNOLOGY, BENGALURU (AUG 2027) · VERIFIED EVIDENCE</text>
   </g>
-  <g stroke="#d8b467" stroke-width="1.8" fill="none" opacity="0.78">
-    <path d="M10,28 L10,10 L28,10"/>
-    <path d="M972,10 L990,10 L990,28"/>
-    <path d="M10,222 L10,240 L28,240"/>
-    <path d="M972,240 L990,240 L990,222"/>
+  <g stroke="#d8b467" stroke-width="1.8" fill="none" opacity="0.82">
+    <path d="M10,30 L10,10 L30,10"/>
+    <path d="M970,10 L990,10 L990,30"/>
+    <path d="M10,240 L10,260 L30,260"/>
+    <path d="M970,260 L990,260 L990,240"/>
   </g>
-  <rect x="1" y="1" width="998" height="248" rx="14" fill="none" stroke="#d8b467" stroke-opacity="0.5" stroke-width="1.5"/>
+  <rect x="1" y="1" width="998" height="268" rx="16" fill="none" stroke="#d8b467" stroke-opacity="0.55" stroke-width="1.5"/>
 </svg>

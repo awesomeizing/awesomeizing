@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://awesomeizing.github.io/sukesh-portfolio/">
-  <img src="assets/header.svg" width="100%" alt="Animated Teyvat sky island banner with Celestia astrolabe and glowing gold emblem reading SUKESH — Five-Star Builder" />
+  <img src="assets/header.svg" width="100%" alt="Animated Teyvat sky island banner featuring Traveler, Paimon guide, Celestia astrolabe, 7 Elemental Visions, and SUKESH — Five-Star Architect" />
 </a>
 
 **Sukesh O** · Bengaluru, India · B.E. CSE (Aug 2027) at Global Academy of Technology.<br/>
@@ -12,7 +12,7 @@ I build local-first desktop apps, backend pipelines, and PyTorch vision models �
 <br/><br/>
 
 <a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="https://img.shields.io/badge/Main_Portfolio%3A_Six_Views-0b1228?style=for-the-badge&logo=astro&logoColor=ffe59e" alt="Main Portfolio: Six Views" /></a>
-<a href="https://awesomeizing.github.io/"><img src="https://img.shields.io/badge/Teyvat_Hub_%26_7_Worlds-0b1228?style=for-the-badge&logo=vercel&logoColor=7fe3ff" alt="Teyvat Hub and 7 Interactive Worlds" /></a>
+<a href="https://awesomeizing.github.io/"><img src="https://img.shields.io/badge/3D_Genshin_Hub_%26_7_Worlds-0b1228?style=for-the-badge&logo=vercel&logoColor=7fe3ff" alt="3D Genshin Hub and 7 Interactive Worlds" /></a>
 <a href="https://www.linkedin.com/in/sukesh-%C3%B8-919b52320/"><img src="https://img.shields.io/badge/LinkedIn-0b1228?style=for-the-badge&logo=linkedin&logoColor=7fe3ff" alt="LinkedIn" /></a>
 <a href="mailto:awesomeizing@gmail.com"><img src="https://img.shields.io/badge/Email-0b1228?style=for-the-badge&logo=gmail&logoColor=ffe59e" alt="Email" /></a>
 
@@ -21,39 +21,40 @@ I build local-first desktop apps, backend pipelines, and PyTorch vision models �
 ## Character Constellation
 
 <a href="https://awesomeizing.github.io/sukesh-portfolio/">
-  <img src="assets/constellation.svg" width="100%" alt="Sukesh's Character Constellation: Local-first execution, Inspectable ML, Measured distribution, and Playable storytelling" />
+  <img src="assets/constellation.svg" width="100%" alt="Kaedehara Kazuha Stella Fortuna Constellation showcasing Sukesh's engineering and distribution craft" />
 </a>
 
 ## Archon Quest
 
 <a href="https://klay-beta.pages.dev">
-  <img src="assets/klay-wish.svg" width="100%" alt="Event Wish Banner: KLAY — Local-First AI Video Studio with NVENC/CPU FFmpeg, Faster-Whisper, and Puppeteer" />
+  <img src="assets/klay-wish.svg" width="100%" alt="Character Event Wish Banner: Raiden Shogun and KLAY Local-First AI Video Studio" />
 </a>
+
+## Elemental Domains · Seven Playable Portfolio Worlds
 
 <div align="center">
 
-| Elemental Domain | Interactive Portfolio World | Medium |
-| :--- | :--- | :--- |
-| **Pyro · Main Portfolio** | [**Six Views (Primary)**](https://awesomeizing.github.io/sukesh-portfolio/) | Interactive woodblock print · 6 flagship builds |
-| **Celestia · Command Hub** | [**Teyvat Wish Hub**](https://awesomeizing.github.io/) | Live wish banner + 6 playable demos |
-| **Anemo · 3D Overworld** | [**Island 3D**](https://awesomeizing.github.io/worlds/island.html) | Playable WebGL island exploration |
-| **Electro · Opening OP** | [**Anime Arc**](https://awesomeizing.github.io/worlds/anime.html) | Seasonal anime episode selector |
-| **Geo · Ink Pages** | [**Manga Vol. 1**](https://awesomeizing.github.io/worlds/manga.html) | Page-turning monochrome chapters |
-| **Cryo · Late Express** | [**Night Train**](https://awesomeizing.github.io/worlds/train.html) | Interactive station-by-station ride |
-| **Hydro · Crate Dig** | [**Record Shop**](https://awesomeizing.github.io/worlds/records.html) | Spin sleeves & preview tracks |
-| **Dendro · 16-Bit Map** | [**Pixel Town**](https://awesomeizing.github.io/worlds/pixel.html) | Walkable pixel-art RPG town |
+<a href="https://awesomeizing.github.io/sukesh-portfolio/"><img src="assets/domain-sixviews.svg" width="24%" alt="Six Views — Primary Main Portfolio" /></a>
+<a href="https://awesomeizing.github.io/"><img src="assets/domain-hub.svg" width="24%" alt="Teyvat 3D Hub — Wish Banner & 6 Demos" /></a>
+<a href="https://awesomeizing.github.io/worlds/island.html"><img src="assets/domain-island.svg" width="24%" alt="Island 3D World" /></a>
+<a href="https://awesomeizing.github.io/worlds/anime.html"><img src="assets/domain-anime.svg" width="24%" alt="The Sukesh Arc — Anime" /></a>
+<br/>
+<a href="https://awesomeizing.github.io/worlds/manga.html"><img src="assets/domain-manga.svg" width="24%" alt="Manga Volume One" /></a>
+<a href="https://awesomeizing.github.io/worlds/train.html"><img src="assets/domain-train.svg" width="24%" alt="Night Train" /></a>
+<a href="https://awesomeizing.github.io/worlds/records.html"><img src="assets/domain-records.svg" width="24%" alt="Sukesh Records" /></a>
+<a href="https://awesomeizing.github.io/worlds/pixel.html"><img src="assets/domain-pixel.svg" width="24%" alt="Pixel Town" /></a>
 
 </div>
 
 ## Talents &amp; Artifacts
 
-<a href="https://awesomeizing.github.io/#demos">
-  <img src="assets/talents-pokemon.svg" width="100%" alt="Pokemon Pokeball Artifact Loadout displaying Sukesh's verified Frontend, Backend, ML, Growth, and Cloud stacks" />
+<a href="https://awesomeizing.github.io/#arena">
+  <img src="assets/talents-pokemon.svg" width="100%" alt="Genshin Talents and 5-Star Artifacts presented with Pikachu, Charizard, Mewtwo, Bulbasaur, Lucario and Pokeball capsules" />
 </a>
 
 ## Contribution Arena — Pikachu vs Charizard
 
-<sub>Pikachu firing Thunderbolt chains and Volt Tackle across 53 weeks of commits while Charizard counters with Flamethrower. Real contribution counts, active days, and peak commit days render live from the GitHub GraphQL API.</sub>
+<sub>Pikachu firing Thunderbolt and Volt Tackle across 53 weeks of commits while Charizard counters with Flamethrower. Real contribution counts, active days, and peak commit days render live from the GitHub GraphQL API.</sub>
 
 <br/><br/>
 
@@ -64,5 +65,5 @@ I build local-first desktop apps, backend pipelines, and PyTorch vision models �
 <br/>
 
 <a href="https://awesomeizing.github.io/">
-  <img src="assets/footer.svg" width="100%" alt="Ad Astra Abyssosque — Thanks for stopping by, Traveler. Liyue Lantern Rite and Statue of The Seven finale linking to Six Views and the 3D Teyvat Hub." />
+  <img src="assets/footer.svg" width="100%" alt="Ad Astra Abyssosque — Thanks for stopping by, Traveler. Liyue Lantern Rite and Statue of The Seven finale." />
 </a>
