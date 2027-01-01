@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 205" width="1200" height="205" role="img" aria-label="7 Interactive Portfolio Worlds">
+  <defs>
+    <linearGradient id="gBorder" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#b88422"/>
+      <stop offset="50%" stop-color="#ffe599"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <style>
+      .dot { animation: p 2.2s ease-in-out infinite; }
+      .scan { animation: sc 4.8s linear infinite; }
+      @keyframes p { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes sc { 0% { transform: translateX(0); } 100% { transform: translateX(1120px); } }
+    </style>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="201" rx="18" fill="#070a12" stroke="url(#gBorder)" stroke-width="2"/>
+  <rect class="scan" x="20" y="6" width="80" height="2" fill="#ffe599" opacity="0.7"/>
+
+  <circle class="dot" cx="34" cy="34" r="5" fill="#f5c451"/>
+  <text x="50" y="39" fill="#ffe599" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" letter-spacing="1.4">MULTI-VERSE PORTFOLIO · 7 PLAYABLE EXPERIENCES</text>
+  <text x="1166" y="39" text-anchor="end" fill="#7dd3fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">OPEN ARCADE ↗</text>
+
+  <text x="28" y="76" fill="#f6f2e9" font-family="'Segoe UI', system-ui, sans-serif" font-size="25" font-weight="800">Same 6 flagship builds. 7 completely different interactive worlds.</text>
+
+  <!-- 7 World Tiles -->
+  <g transform="translate(28, 100)" font-family="'Segoe UI', system-ui, sans-serif">
+    <rect x="0" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#f5c451" stroke-opacity="0.5"/>
+    <text x="14" y="26" fill="#f5c451" font-size="11" font-weight="800">01 · ASTRO</text>
+    <text x="14" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Woodblock</text>
+    <text x="14" y="66" fill="#94a3b8" font-size="11">14-pass Edo scroll</text>
+
+    <rect x="165" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#38bdf8" stroke-opacity="0.5"/>
+    <text x="179" y="26" fill="#7dd3fc" font-size="11" font-weight="800">02 · 3D FLIGHT</text>
+    <text x="179" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Island World</text>
+    <text x="179" y="66" fill="#94a3b8" font-size="11">Fly &amp; land on cases</text>
+
+    <rect x="330" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#ff4769" stroke-opacity="0.55"/>
+    <text x="344" y="26" fill="#ff708b" font-size="11" font-weight="800">03 · ANIME FX</text>
+    <text x="344" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Sukesh Arc</text>
+    <text x="344" y="66" fill="#94a3b8" font-size="11">Eye-flare cut-ins</text>
+
+    <rect x="495" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#f5c451" stroke-opacity="0.45"/>
+    <text x="509" y="26" fill="#ffe599" font-size="11" font-weight="800">04 · COMIC</text>
+    <text x="509" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Manga Vol. 1</text>
+    <text x="509" y="66" fill="#94a3b8" font-size="11">Slanted ink panels</text>
+
+    <rect x="660" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#34d399" stroke-opacity="0.5"/>
+    <text x="674" y="26" fill="#6ee7b7" font-size="11" font-weight="800">05 · TRANSIT</text>
+    <text x="674" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Night Train</text>
+    <text x="674" y="66" fill="#94a3b8" font-size="11">Sunset to sunrise</text>
+
+    <rect x="825" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#c084fc" stroke-opacity="0.5"/>
+    <text x="839" y="26" fill="#d8b4fe" font-size="11" font-weight="800">06 · VINYL</text>
+    <text x="839" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Record Shop</text>
+    <text x="839" y="66" fill="#94a3b8" font-size="11">Scratch &amp; crossfade</text>
+
+    <rect x="990" y="0" width="154" height="78" rx="12" fill="#121726" stroke="#fbbf24" stroke-opacity="0.5"/>
+    <text x="1004" y="26" fill="#fcd34d" font-size="11" font-weight="800">07 · GAME</text>
+    <text x="1004" y="49" fill="#f6f2e9" font-size="16" font-weight="800">Pixel Town</text>
+    <text x="1004" y="66" fill="#94a3b8" font-size="11">Jump &amp; collect coins</text>
+  </g>
+</svg>
