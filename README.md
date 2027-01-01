@@ -45,23 +45,24 @@ I build local-first desktop apps, backend pipelines, and PyTorch vision models �
 
 </div>
 
-## Talents & Artifacts
+## Talents &amp; Artifacts
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,py,cpp,kotlin,react,nodejs,electron,astro,vite,tailwind&theme=dark" alt="TypeScript, JavaScript, Python, C++, Kotlin, React, Node.js, Electron, Astro, Vite, Tailwind CSS" /><br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,postgres,sqlite,firebase,supabase,aws,git,github,vercel&theme=dark" alt="PyTorch, PostgreSQL, SQLite, Firebase, Supabase, AWS, Git, GitHub, Vercel" />
-</p>
+<a href="https://awesomeizing.github.io/#demos">
+  <img src="assets/talents-pokemon.svg" width="100%" alt="Pokemon Pokeball Artifact Loadout displaying Sukesh's verified Frontend, Backend, ML, Growth, and Cloud stacks" />
+</a>
 
 ## Contribution Arena — Pikachu vs Charizard
 
-<sub>Two rivals battle across 53 weeks of live commits — Pikachu firing Thunderbolt chains, Charizard breathing Flamethrower across high-commit cells. Updated daily from the GitHub GraphQL contribution calendar.</sub>
+<sub>Pikachu firing Thunderbolt chains and Volt Tackle across 53 weeks of commits while Charizard counters with Flamethrower. Real contribution counts, active days, and peak commit days render live from the GitHub GraphQL API.</sub>
 
 <br/><br/>
 
-<img src="assets/pokemon-battle.svg" width="100%" alt="Animated Pikachu vs Charizard battle fighting across Sukesh's live 53-week GitHub contribution calendar" />
+<a href="https://awesomeizing.github.io/">
+  <img src="assets/pokemon-battle.svg" width="100%" alt="Detailed animated Pikachu vs Charizard battle fighting across Sukesh's live 53-week GitHub contribution calendar with live commit stats" />
+</a>
 
 <br/>
 
-<a href="https://awesomeizing.github.io/sukesh-portfolio/">
-  <img src="assets/footer.svg" width="100%" alt="Ad Astra Abyssosque — Liyue Sky Lanterns footer linking to Six Views" />
+<a href="https://awesomeizing.github.io/">
+  <img src="assets/footer.svg" width="100%" alt="Ad Astra Abyssosque — Thanks for stopping by, Traveler. Liyue Lantern Rite and Statue of The Seven finale linking to Six Views and the 3D Teyvat Hub." />
 </a>
